@@ -1,16 +1,26 @@
 # Chandradeepsinh (Jade) Jadeja — Portfolio
 
-A small, fast, dependency-free static site. Pure HTML + CSS (fonts from Google Fonts).
-No build step, no framework — just open or deploy the files.
+A small, fast static site in one page. No build step, no framework — just open or deploy the files.
 
 ## Pages
-- `index.html` — landing (block grid)
-- `work.html` — experience + projects
-- `skills.html` — tools + stack
-- `about.html` — about + education
-- `connect.html` — contact
+- `index.html` — the whole site: intro, experience, education, what I bring to a team, projects,
+  skills, contact. The page is one walk down a 3D warehouse aisle. Scrolling moves you forward,
+  and the aisle light, the pick lights on the racks and every accent in the interface share one
+  colour that flows from amber at the top to green at the contact section.
+- `work.html`, `skills.html`, `about.html`, `connect.html` — the old pages. They now only
+  forward to the matching section of `index.html`, so old links keep working.
 
 All links are relative, so it works on any static host.
+
+## What it loads from the internet
+- Fonts from Google Fonts.
+- three.js r128 from cdnjs, for the 3D aisle. If it can't load (offline, or WebGL is off),
+  the page drops the 3D and shows the same content over a plain colour-shifting background.
+
+## Editing the content
+Everything is in `index.html`. The text is plain HTML inside `<main>`. One thing is tuned
+near the top of the script:
+- `STOPS` — the six colours of the walk, one per section, as hue / saturation / lightness.
 
 ## Run locally
 Just open `index.html` in a browser. (For clean navigation you can also run a tiny
