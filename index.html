@@ -62,6 +62,7 @@
   /* dock */
   .hero{min-height:var(--vh);display:grid;grid-template-rows:1fr auto;justify-items:center;gap:1.6rem;padding:5.5rem var(--gr) 3.6rem var(--gl);text-align:center}
   .mid{position:relative;align-self:center;display:grid;gap:1rem;justify-items:center;max-width:min(100%,56rem)}
+  .hero{overflow:hidden}
   .mid{text-shadow:0 2px 26px rgba(4,6,10,.75)}
   .mid::before{content:"";position:absolute;inset:-34% -20%;z-index:-1;background:radial-gradient(closest-side,rgba(6,8,13,.92),rgba(6,8,13,.74) 52%,rgba(6,8,13,.3) 80%,transparent)}
   .mid>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
@@ -140,7 +141,12 @@
   .shelf li{padding:.8rem 0;border-bottom:1px solid var(--line);min-width:0}
   .shelf h3{font-family:var(--f-mono);font-size:.7rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
   .shelf p{margin-top:.25rem}
+  .shelf li:last-child:nth-child(odd){grid-column:1/-1}
   @media(max-width:640px){.shelf{grid-template-columns:minmax(0,1fr)}}
+  .builds>li.flag{margin:.6rem calc(-1*clamp(.7rem,1.6vw,1.1rem));padding:0 clamp(.7rem,1.6vw,1.1rem);border:1px solid color-mix(in srgb,var(--acc) 45%,transparent);border-radius:14px;background:color-mix(in srgb,var(--acc) 9%,transparent);box-shadow:0 0 40px -18px var(--acc)}
+  .builds>li.flag h3{font-size:1.18rem}
+  .badge{display:inline-block;margin-bottom:.5rem;font-family:var(--f-mono);font-size:.6rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;background:var(--acc);color:var(--ink);padding:.18rem .55rem;border-radius:999px}
+  .jobs .tags{font-variant-numeric:tabular-nums}
 
   /* approach */
   .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:12px;overflow:hidden}
@@ -204,17 +210,33 @@
     <p class="eyebrow"><b>01</b>Experience</p>
     <h2>Five stops, latest first.</h2>
     <p class="lede">I came up on operations floors and in supply chains, where a late truck or a wrong order has a real cost. Most people call me Jade.</p>
-    <ol class="rows">
-      <li><span class="when">Jan 2026 – Present</span><div><h3>Store Operations Manager <span>· Wollaston's Market (West Village), Boston</span></h3><p>Run store operations, inventory, purchase orders and shift scheduling. Introduced new products that lifted <b>margins up to 40%</b>.</p></div></li>
-      <li><span class="when">Apr – Jul 2026</span><div><h3>Product Manager Intern <span>· IpserLab, remote</span></h3><p>Worked on a real estate product in active development, taking direction and requirements directly from the CEO.</p></div></li>
-      <li><span class="when">Jan – Aug 2024</span><div><h3>Supply Chain Analyst <span>· Sitaram Petroleum, Gujarat</span></h3><p>Built Excel forecasting models reaching <b>about 70% accuracy</b> and cut delivery delays, supporting <b>about 7% profit growth</b>.</p></div></li>
-      <li><span class="when">Jun – Dec 2023</span><div><h3>Operations Manager <span>· DP Transport Co., Gujarat</span></h3><p>Improved <b>on-time delivery about 15%</b> and <b>customer satisfaction roughly 25%</b> by streamlining schedules, routes and dispatch.</p></div></li>
-      <li><span class="when">Jan – May 2023</span><div><h3>Web Developer Intern <span>· Metanoia Infotech, Gujarat</span></h3><p>Supported backend reporting for a logistics system and built dashboards to client requirements.</p></div></li>
+    <ol class="builds jobs">
+      <li><details>
+        <summary><span class="sum"><h3>Operations Manager <span>· Wollaston's Market, West Village</span></h3><p class="tags">Jan 2026 – Present · Boston, MA</p><p class="short">Run day-to-day store operations and grew product margins up to 40% with new deli products.</p></span><span class="more" aria-hidden="true"></span></summary>
+        <div class="body"><ul class="pts"><li><b>Oversee store operations,</b> inventory, purchase orders and shift scheduling day to day.</li><li><b>Grew product margins up to 40%</b> by introducing and merchandising new deli products.</li><li><b>Used AI tools to analyze sales and inventory data</b> and inform product and ordering decisions.</li><li><b>Built AI-assisted summaries</b> so the team gets trusted answers from sales data without manual report pulls.</li><li><b>Coordinate staff and suppliers</b> to keep the floor and deli running smoothly through peak hours.</li></ul></div>
+      </details></li>
+      <li><details>
+        <summary><span class="sum"><h3>Product Manager Intern <span>· IpserLab, LLC</span></h3><p class="tags">Apr 2026 – Jul 2026 · Remote</p><p class="short">Worked on a real estate product in active development, taking product direction straight from the CEO.</p></span><span class="more" aria-hidden="true"></span></summary>
+        <div class="body"><ul class="pts"><li><b>Contributed to a real estate product</b> with the team, joining meetings and sharing regular progress updates.</li><li><b>Took product direction and requirements directly from the CEO</b> on a project in active development.</li><li><b>Translated product direction into clear tasks</b> and tracked progress across priorities.</li><li><b>Used AI tools to synthesize market research</b> into clear product requirements.</li><li><b>Helped shape AI-enabled product features,</b> defining how the product turned user data into actionable insight.</li></ul></div>
+      </details></li>
+      <li><details>
+        <summary><span class="sum"><h3>Supply Chain Analyst <span>· Sitaram Petroleum</span></h3><p class="tags">Jun 2024 – Dec 2024 · Gujarat, India</p><p class="short">Built forecasting models reaching about 70% accuracy and cut delivery delays, supporting about 7% profit growth.</p></span><span class="more" aria-hidden="true"></span></summary>
+        <div class="body"><ul class="pts"><li><b>Built Excel forecasting models reaching about 70% forecast accuracy</b> from market and demand research.</li><li><b>Conducted market and demand research</b> to identify inventory gaps and align purchasing with forecasted needs.</li><li><b>Partnered with vendors and logistics teams</b> to streamline inbound and outbound scheduling.</li><li><b>Implemented process improvements</b> that reduced delivery delays and supported about 7% profit growth.</li></ul></div>
+      </details></li>
+      <li><details>
+        <summary><span class="sum"><h3>Project Manager <span>· DP Transport Co.</span></h3><p class="tags">Jun 2023 – Jun 2024 · Gujarat, India</p><p class="short">Improved on-time delivery about 15% and customer satisfaction about 25% by owning the daily dispatch plan.</p></span><span class="more" aria-hidden="true"></span></summary>
+        <div class="body"><ul class="pts"><li><b>Improved on-time delivery about 15%</b> by owning the daily dispatch plan and streamlining schedules and dispatch.</li><li><b>Lifted customer satisfaction about 25%</b> by leading field staff and vendors and tracking delivery commitments to completion.</li><li><b>Optimized delivery routes and load plans</b> to cut miles and improve efficiency.</li><li><b>Brought in new client accounts</b> while keeping delivery margins and costs aligned.</li><li><b>Kept delivery on a predictable cadence</b> by tracking milestones, dependencies and risks and giving stakeholders status updates.</li><li><b>Supported about 7% profit growth</b> overall.</li></ul></div>
+      </details></li>
+      <li><details>
+        <summary><span class="sum"><h3>Project Management Intern <span>· Metanoia Infotech</span></h3><p class="tags">Jan 2023 – May 2023 · Gujarat, India</p><p class="short">Supported logistics-system development with SQL reports and client dashboards.</p></span><span class="more" aria-hidden="true"></span></summary>
+        <div class="body"><ul class="pts"><li><b>Supported logistics-system development</b> to improve backend reporting and data access.</li><li><b>Wrote SQL queries and reports</b> to improve backend data access and visibility.</li><li><b>Created feature-specific dashboards</b> from client requirements to enhance data visibility.</li></ul></div>
+      </details></li>
     </ol>
+    <p class="hint">Click a role to see everything I did there.</p>
     <p class="sub">Education</p>
     <ol class="rows">
-      <li><span class="when">Expected Dec 2026</span><div><h3>M.S. Informatics, Cloud Computing major <span>· Northeastern University</span></h3><p>Cloud Computing, Project Management, AI Systems, Data Management.</p></div></li>
-      <li><span class="when">Undergraduate</span><div><h3>B.S. Information Technology <span>· Auro University</span></h3></div></li>
+      <li><span class="when">Expected Dec 2026</span><div><h3>M.S. Informatics, Major in Cloud Computing <span>· Northeastern University, Boston, MA</span></h3><p>Relevant coursework: Cloud Computing, Project Management, AI Systems, Data Management.</p></div></li>
+      <li><span class="when">2022</span><div><h3>B.S. Information Technology <span>· Auro University, Gujarat, India</span></h3></div></li>
     </ol>
   </div></section>
 
@@ -237,23 +259,27 @@
 
   <section class="stop" id="projects" data-stop="3"><div class="panel">
     <p class="eyebrow"><b>03</b>Projects</p>
-    <h2>Four builds, latest first.</h2>
+    <h2>Five builds, flagship first.</h2>
     <ol class="builds">
-      <li><details>
-        <summary><span class="sum"><h3>Feminine Intelligence Agency (FIA) Scenario Pipeline <span>· Sponsored project · 2026</span></h3><p class="tags">Scenario design · AI pipeline · Python · Claude API</p><p class="short">Tests whether AI chatbots notice the early warning signs of a manipulative relationship. I design the scenario grid from the sponsor's inputs and generate the scenarios.</p></span><span class="more" aria-hidden="true"></span></summary>
-        <div class="body"><p>A people-centred project. Women increasingly ask AI chatbots for relationship advice, and early warning signs are small and easy to explain away. Each test is a realistic scenario with an answer key, so the chatbots' replies can be scored.</p><ul class="pts"><li><b>Designed the scenario grid</b> from the sponsor's inputs: 17 partner types, 21 cultures and demographic slots, balanced so every type gets the same count and cultures rotate evenly. Combinations that can't happen in real life are flagged and skipped.</li><li><b>Generate the scenarios:</b> each is a 280–340 word story written as a woman describing her partner, built from the sponsor's own vocabulary and metaphor patterns, with an answer key of 6–10 tagged quotes.</li><li><b>Built in quality control:</b> about 40 automated checks on voice, exact quotes, tag rules and uniqueness, with up to two automatic fix rounds before a draft is rejected.</li><li><b>Turned sponsor feedback into rules,</b> such as a natural first-person voice instead of romance-novel writing, and evidence behind every tag.</li><li><b>Where it stands:</b> a 170-scenario grid is built and a 34-scenario pilot is next. 130 automated tests pass. None of the 164 scenarios from the old process met the new rules.</li></ul></div>
+      <li class="flag"><details open>
+        <summary><span class="sum"><span class="badge">Flagship project</span><h3>Feminine Intelligence Agency (FIA) Scenario Pipeline <span>· Sponsored · 2026</span></h3><p class="tags">AI pipeline · Python · Claude API</p><p class="short">An end-to-end Python and Claude API pipeline that generates the test scenarios used to score whether AI chatbots flag the early warning signs of a manipulative relationship.</p></span><span class="more" aria-hidden="true"></span></summary>
+        <div class="body"><p>A people-centred project. Women increasingly ask AI chatbots for relationship advice, and early warning signs are small and easy to explain away. My job is to design the scenario grid from the sponsor's inputs and generate the scenarios.</p><ul class="pts"><li><b>Built an end-to-end Python + Claude API pipeline</b> that generates the scenarios and answer keys used to score whether AI chatbots flag early warning signs in relationship scenarios.</li><li><b>Designed a balanced, governed scenario dataset</b> across 17 partner types and 21 cultures, flagging impossible combinations to keep the data clean and representative.</li><li><b>Defined clear acceptance criteria:</b> 280–340 word test scenarios with answer keys of 6–10 tagged quotes, so every model response can be scored objectively.</li><li><b>Turned a fuzzy research goal into a repeatable, data-driven evaluation</b> by translating the sponsor's inputs into a structured scenario grid and requirements.</li><li><b>Built in quality control:</b> about 40 automated checks on voice, exact quotes, tag rules and uniqueness, with up to two automatic fix rounds before a draft is rejected.</li><li><b>Where it stands:</b> a 170-scenario grid is built and a 34-scenario pilot is next. 130 automated tests pass.</li></ul></div>
       </details></li>
       <li><details>
-        <summary><span class="sum"><h3>PRISERE, AI Risk Intelligence Platform <span>· Sponsored project</span></h3><p class="tags">Product management · Business analysis</p><p class="short">Led product and business analysis for a small-business resilience and risk intelligence platform.</p></span><span class="more" aria-hidden="true"></span></summary>
-        <div class="body"><ul class="pts"><li><b>Defined the user journey</b> end to end: onboarding, business profiling, scenario analysis and reporting.</li><li><b>Scoped a privacy-first data flow</b> that keeps only derived risk outputs, never the raw financial records.</li><li><b>Specified a QuickBooks API intake</b> with a manual upload fallback for businesses that can't connect.</li><li><b>Prioritized the dashboard risk indicators</b> owners see first.</li></ul></div>
+        <summary><span class="sum"><h3>PRISERE, AI Risk Intelligence Platform <span>· Sponsored</span></h3><p class="tags">Product management · Business analysis</p><p class="short">Led product and business analysis for a small-business resilience and risk intelligence platform.</p></span><span class="more" aria-hidden="true"></span></summary>
+        <div class="body"><ul class="pts"><li><b>Led product and business analysis</b> for a small-business resilience and risk intelligence platform.</li><li><b>Defined the end-to-end user journey</b> from onboarding and business profiling to scenario analysis and reporting.</li><li><b>Scoped a privacy-first data flow</b> retaining only derived risk outputs instead of raw financial records.</li><li><b>Specified a QuickBooks API intake</b> with a manual-upload fallback and prioritized the dashboard risk indicators.</li></ul></div>
       </details></li>
       <li><details>
-        <summary><span class="sum"><h3>Logistics booking website <span>· Web project</span></h3><p class="tags">SQL Server · Firebase · Dashboards</p><p class="short">Backend reporting and dashboards for a logistics booking tool.</p></span><span class="more" aria-hidden="true"></span></summary>
-        <div class="body"><ul class="pts"><li><b>Built backend reporting and data access</b> for the booking tool, backed by SQL Server.</li><li><b>Created feature dashboards</b> so the team could see activity without requesting a report each time.</li></ul></div>
+        <summary><span class="sum"><h3>Logistics Booking Website <span>· Web project</span></h3><p class="tags">SQL Server · Firebase · Dashboards</p><p class="short">Backend reporting and dashboards for a logistics booking tool.</p></span><span class="more" aria-hidden="true"></span></summary>
+        <div class="body"><ul class="pts"><li><b>Built backend reporting and data access,</b> backed by SQL Server, with feature dashboards so the team could see activity without requesting a report.</li></ul></div>
       </details></li>
       <li><details>
-        <summary><span class="sum"><h3>Logistics management app <span>· Academic project</span></h3><p class="tags">Android · Java · Firebase</p><p class="short">An Android app built around a logistics dashboard, from brief to working features.</p></span><span class="more" aria-hidden="true"></span></summary>
-        <div class="body"><ul class="pts"><li><b>Gathered requirements and wrote user stories</b> before building.</li><li><b>Built the app</b> in Java on Android, with Firebase behind it.</li><li><b>Practice in turning a brief</b> into a working feature set end to end.</li></ul></div>
+        <summary><span class="sum"><h3>Logistics Management App <span>· Academic</span></h3><p class="tags">Android · Java · Firebase</p><p class="short">An Android app built around a logistics dashboard, from brief to working features.</p></span><span class="more" aria-hidden="true"></span></summary>
+        <div class="body"><ul class="pts"><li><b>Gathered requirements and wrote user stories,</b> then built an Android app around a logistics dashboard, from brief to working features.</li></ul></div>
+      </details></li>
+      <li><details>
+        <summary><span class="sum"><h3>Demand Forecasting Models <span>· Supply chain analytics</span></h3><p class="tags">Advanced Excel · Forecasting</p><p class="short">Excel forecasting models reaching about 70% accuracy, used to align purchasing with real demand.</p></span><span class="more" aria-hidden="true"></span></summary>
+        <div class="body"><ul class="pts"><li><b>Built Excel forecasting models reaching about 70% accuracy</b> and used them to align purchasing with real demand.</li></ul></div>
       </details></li>
     </ol>
     <p class="hint">Click a project to see the details.</p>
@@ -261,14 +287,15 @@
 
   <section class="stop" id="skills" data-stop="4"><div class="panel">
     <p class="eyebrow"><b>04</b>Skills</p>
-    <h2>What's on the shelf.</h2>
+    <h2>Seven aisles of tools and methods.</h2>
     <ul class="shelf">
-      <li><h3>Product &amp; delivery</h3><p>Jira · Asana · Figma · Agile / Scrum</p></li>
-      <li><h3>Supply chain &amp; ops</h3><p>SAP (ERP) · ERP, TMS, WMS · S&amp;OP · Forecasting · Demand planning</p></li>
-      <li><h3>Analytics &amp; BI</h3><p>Advanced Excel · Power BI · Tableau · Google Sheets</p></li>
-      <li><h3>Data &amp; databases</h3><p>MySQL · SQL Server · SSMS · Firebase · Supabase</p></li>
-      <li><h3>Languages &amp; web</h3><p>Python · JavaScript · Java · C# · HTML5 · CSS3</p></li>
-      <li><h3>Cloud, dev &amp; APIs</h3><p>AWS (S3) · .NET · AngularJS · REST APIs · QuickBooks API · Google Maps API · Android Studio · Visual Studio</p></li>
+      <li><h3>Languages &amp; web</h3><p>Python · SQL · Java · C# · JavaScript · HTML/CSS</p></li>
+      <li><h3>Data &amp; databases</h3><p>MySQL · BigQuery · Microsoft SQL Server · SSMS · Firebase · Supabase · Data warehousing</p></li>
+      <li><h3>Analytics &amp; BI</h3><p>Advanced Excel · Power BI · Tableau · Google Sheets · KPI &amp; outcome metrics</p></li>
+      <li><h3>Cloud &amp; dev</h3><p>AWS (S3) · .NET · AngularJS · REST APIs · Google Maps API · QuickBooks API · Android Studio · Visual Studio</p></li>
+      <li><h3>Product &amp; delivery</h3><p>Requirements · User stories · Acceptance criteria · Roadmaps · OKRs · Prioritization (RICE, MoSCoW) · Jira · Asana · Figma · Agile / Scrum</p></li>
+      <li><h3>Supply chain &amp; ops</h3><p>SAP (ERP) · ERP, TMS, WMS · S&amp;OP · Forecasting · Demand planning · Data quality · Governance</p></li>
+      <li><h3>AI</h3><p>LLM evaluation · Prompting · Claude API · AI-assisted analysis</p></li>
     </ul>
   </div></section>
 
