@@ -6,310 +6,459 @@
 <title>Chandradeepsinh Jadeja</title>
 <meta name="description" content="Chandradeepsinh (Jade) Jadeja. Project manager, product manager, technical program manager and product developer with an operations and supply chain background. Open to 2027 roles.">
 <meta property="og:title" content="Chandradeepsinh Jadeja">
-<meta property="og:description" content="Product manager with an operations and supply chain background. I turn messy operations problems into products that ship.">
+<meta property="og:description" content="I turn messy operations problems into products that ship. Follow the route down the mountain.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#07090d">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 72'%3E%3Cpath d='M32 3 61 19.5V52.5L32 69 3 52.5V19.5ZM3 19.5 32 36 61 19.5M32 36V69' fill='%2307090d' stroke='%23f3f2ee' stroke-width='5' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#070b14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070b14'/%3E%3Cpath d='M5 52 27 16l8 13 6-8 18 31Z' fill='%23eef2f8'/%3E%3Ccircle cx='27' cy='11' r='4' fill='%23ff9a5a'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
 <style>
-  /* Layout: the whole page is one walk down a warehouse aisle. Scrolling moves you forward; the pick lights on the racks, the aisle light and every accent in the interface share one colour that flows from amber at the dock to green at shipping. Content sits in glass panels that pass by like stops on a pick path. */
-  :root{
-    color-scheme:dark;
-    --bg:#07090d; --fg:#f3f2ee; --mut:#a9adb7; --line:rgba(243,242,238,.14); --ink:#0a0c11; --acc:#ff8133; --ok:#58e08f; --bad:#ff6b6b;
-    --f-disp:"Archivo","Helvetica Neue",Arial,sans-serif;
-    --f-body:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
-    --f-mono:"JetBrains Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;
-    --gl:max(20px,env(safe-area-inset-left,0px)); --gr:max(20px,env(safe-area-inset-right,0px));
-    --vh:100vh;
-  }
-  @supports(height:100svh){:root{--vh:100svh}}
-  *{box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%}
-  body{margin:0;color:var(--fg);font-family:var(--f-body);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased;
-    background:radial-gradient(120% 70% at 50% 100%,color-mix(in srgb,var(--acc) 26%,var(--bg)),var(--bg) 62%) fixed var(--bg)}
-  h1,h2,h3,p,ul,ol,dl,dd{margin:0}
-  ul,ol{padding:0;list-style:none}
-  a{color:inherit}
-  button{font:inherit;color:inherit}
-  ::selection{background:var(--acc);color:var(--ink)}
-  :focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+/* Layout: the mountain is the page. Scrolling is a flight from the summit to base camp. At each stop one narrow field card appears on the left (stage line, title, two big numbers, one small diagram, two short lines, details folded away); between stops there is only scenery. Peak labels on the mountain and an instrument readout show where you are. */
+:root{
+  color-scheme:dark;
+  --bg:#070b14; --ink:#eef2f8; --soft:#c3ccdd; --mut:#98a4bd; --dim:#7a87a3; --line:rgba(255,255,255,.12); --acc:#ff9a5a; --glass:rgba(8,13,25,.76);
+  --serif:"Instrument Serif","Times New Roman",Georgia,serif;
+  --sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;
+  --gx:clamp(12px,2vw,28px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:1rem;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ul,ol,figure,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+::selection{background:var(--acc);color:#1a0d05}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 
-  #gl{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0}
-  .no-gl #gl{display:none}
-  .veil{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse 78% 72% at 50% 50%,transparent 42%,rgba(5,7,11,.62) 100%)}
-  header,main,footer{position:relative;z-index:1}
+#gl{position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;display:block;z-index:0}
+body.no-gl{background:linear-gradient(#0d1a36,#5a6f9c 55%,#151d30)}
+.shade{position:fixed;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(5,9,18,.45),rgba(5,9,18,0) 18%,rgba(5,9,18,0) 78%,rgba(5,9,18,.45))}
 
-  .nav{position:fixed;top:0;left:0;right:0;z-index:10;padding-top:env(safe-area-inset-top,0px)}
-  .nav::before{content:"";position:absolute;inset:0 0 -28px 0;background:linear-gradient(to bottom,rgba(7,9,13,.86),transparent);z-index:-1;pointer-events:none}
-  .nav .in{max-width:1320px;margin:0 auto;display:flex;align-items:center;gap:1.7rem;padding:.85rem var(--gr) .85rem var(--gl)}
-  .brand{display:flex;align-items:center;gap:.6rem;margin-right:auto;text-decoration:none;font-family:var(--f-disp);font-stretch:108%;font-size:1rem;font-weight:300;letter-spacing:-.01em;white-space:nowrap}
-  .brand b{font-weight:800}
-  .brand svg{width:19px;height:21px;flex:none;color:var(--acc)}
-  .nav nav{display:flex;gap:1.6rem;font-size:.92rem}
-  .nav nav a{text-decoration:none;color:var(--mut);padding-block:.2rem;border-bottom:1.5px solid transparent;transition:color .2s,border-color .2s}
-  .nav nav a:hover{color:var(--fg)}
-  .nav nav a[aria-current]{color:var(--fg);border-color:var(--acc)}
-  .navbtn{font-size:.88rem;font-weight:600;text-decoration:none;background:var(--acc);color:var(--ink);padding:.42rem .95rem;border-radius:999px}
-  @media(max-width:859px){.nav nav{display:none}}
-  @media(max-width:520px){.nav .in{gap:.7rem}.brand{font-size:.9rem;gap:.45rem;min-width:0}.brand span{overflow:hidden;text-overflow:ellipsis}.navbtn{font-size:.82rem;padding:.36rem .8rem;flex:none}}
+/* ---- loading ---- */
+.loader{position:fixed;inset:0;z-index:60;display:grid;place-content:center;justify-items:center;gap:.4rem;background:var(--bg);transition:opacity 1s,visibility 0s 1s;text-align:center}
+.loader b{font:400 3.2rem/1 var(--serif)}
+.loader i{font:italic 400 1.4rem var(--serif);color:var(--acc)}
+.loader s{position:relative;width:15rem;height:1px;margin-top:1.4rem;background:var(--line);overflow:hidden;text-decoration:none}
+.loader s::after{content:"";position:absolute;inset:0;width:40%;background:var(--acc);animation:slideline 1.1s ease-in-out infinite}
+@keyframes slideline{from{transform:translateX(-100%)}to{transform:translateX(250%)}}
+.loader span{margin-top:.7rem;font:500 .62rem var(--mono);letter-spacing:.24em;text-transform:uppercase;color:var(--mut)}
+.loader.gone{opacity:0;visibility:hidden}
+html:not(.js) .loader{display:none}
 
-  .loc{position:fixed;left:var(--gl);bottom:calc(env(safe-area-inset-bottom,0px) + 14px);z-index:9;display:flex;align-items:center;gap:.55rem;font-family:var(--f-mono);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--fg);background:rgba(7,9,13,.66);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:999px;padding:.32rem .7rem;font-variant-numeric:tabular-nums}
-  .loc i{width:7px;height:7px;border-radius:50%;background:var(--acc);box-shadow:0 0 10px 1px var(--acc)}
-  @media(max-width:1279px){.loc{display:none}}
+/* ---- top bar ---- */
+.prog{position:fixed;left:0;top:0;z-index:30;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--acc)}
+.top{position:fixed;left:0;right:0;top:0;z-index:20;display:flex;align-items:center;gap:.6rem;padding:calc(env(safe-area-inset-top,0px) + 12px) var(--gx) 10px}
+.brand{margin-right:auto;font:400 1.45rem/1 var(--serif);text-decoration:none;white-space:nowrap;text-shadow:0 1px 14px rgba(0,0,0,.7)}
+.brand em{color:var(--acc)}
+.pill{display:inline-flex;align-items:center;gap:.45rem;height:36px;padding:0 .95rem;border-radius:999px;border:1px solid var(--line);background:var(--glass);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font:600 .68rem var(--mono);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;white-space:nowrap;transition:border-color .2s,background .2s,color .2s}
+.pill:hover{border-color:rgba(255,255,255,.55)}
+.pill.fill{background:var(--acc);border-color:var(--acc);color:#1a0d05}
+.links{display:flex;gap:.6rem}
+@media(max-width:900px){.links{display:none}}
+@media(max-width:520px){.brand{font-size:1.2rem}.pill{padding:0 .7rem;letter-spacing:.1em}}
 
-  /* dock */
-  .hero{min-height:var(--vh);display:grid;grid-template-rows:1fr auto;justify-items:center;gap:1.6rem;padding:5.5rem var(--gr) 3.6rem var(--gl);text-align:center}
-  .mid{position:relative;align-self:center;display:grid;gap:1rem;justify-items:center;max-width:min(100%,56rem)}
-  .hero{overflow:hidden}
-  .mid{text-shadow:0 2px 26px rgba(4,6,10,.75)}
-  .mid::before{content:"";position:absolute;inset:-34% -20%;z-index:-1;background:radial-gradient(closest-side,rgba(6,8,13,.92),rgba(6,8,13,.74) 52%,rgba(6,8,13,.3) 80%,transparent)}
-  .mid>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
-  .mid>*:nth-child(2){animation-delay:.07s}.mid>*:nth-child(3){animation-delay:.14s}.mid>*:nth-child(4){animation-delay:.21s}.mid>*:nth-child(5){animation-delay:.28s}
-  @keyframes rise{from{opacity:0;transform:translateY(16px)}}
-  .status{display:inline-flex;align-items:center;gap:.55rem;font-family:var(--f-mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
-  .status i{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(88,224,143,.18);flex:none}
-  h1{font-family:var(--f-disp);font-stretch:110%;font-weight:300;font-size:clamp(2.2rem,8.4vw,6.4rem);line-height:.94;letter-spacing:-.035em}
-  h1 b{display:block;font-weight:800}
-  .roles{font-family:var(--f-mono);font-size:clamp(.64rem,1.05vw,.78rem);letter-spacing:.1em;text-transform:uppercase;color:#d5d7dd}
-  .pitch{font-size:clamp(1.15rem,2vw,1.55rem);line-height:1.3;font-weight:500;max-width:28ch;text-wrap:balance}
-  .pitch em{font-style:normal;color:var(--acc)}
-  .btns{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;margin-top:.4rem}
-  .btn{display:inline-flex;align-items:center;gap:.45rem;padding:.66rem 1.2rem;border-radius:999px;font-weight:600;font-size:.95rem;text-decoration:none;cursor:pointer;border:1px solid var(--line);background:rgba(7,9,13,.5);transition:border-color .15s,transform .15s}
-  .btn:hover{border-color:var(--fg);transform:translateY(-1px)}
-  .btn.p{background:var(--acc);border-color:var(--acc);color:var(--ink)}
-  .kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));width:min(100%,62rem);text-align:left;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:rgba(8,10,15,.62);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
-  .kpis li{padding:.85rem 1rem;border-left:1px solid var(--line);min-width:0}
-  .kpis li:first-child{border-left:0}
-  .kpis b{display:block;font-family:var(--f-disp);font-stretch:108%;font-weight:800;font-size:clamp(1.3rem,2.4vw,1.9rem);line-height:1;color:var(--acc);font-variant-numeric:tabular-nums}
-  .kpis span{display:block;margin-top:.35rem;font-size:.76rem;line-height:1.3;color:var(--mut)}
-  @media(max-width:760px){
-    .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
-    .kpis li{border-left:0;border-top:1px solid var(--line)}
-    .kpis li:nth-child(-n+2){border-top:0}
-    .kpis li:nth-child(even){border-left:1px solid var(--line)}
-    .kpis li:last-child{grid-column:1/-1}
-  }
+/* ---- hero ---- */
+main{position:relative;z-index:3}
+.stop{position:relative;min-height:100vh}
+.js .stop{min-height:70vh}
+.js .stop:last-of-type{min-height:100vh}
+@media(pointer:coarse){html.js{scroll-snap-type:y mandatory}.js .stop{scroll-snap-align:start}}
+.hero{padding:96px clamp(18px,6vw,96px);max-width:52rem;text-shadow:0 2px 30px rgba(3,6,14,.85)}
+.js .hero{position:fixed;left:0;top:50%;transform:translateY(-50%);width:100%;transition:opacity .5s,transform .6s cubic-bezier(.2,.8,.2,1),visibility 0s}
+.js .stop:not(.on) .hero{opacity:0;visibility:hidden;transform:translateY(-58%);transition:opacity .35s,transform .35s,visibility 0s .35s}
+.hero::before{content:"";position:absolute;z-index:-1;inset:0 -8% 0 -20%;background:radial-gradient(closest-side,rgba(4,8,18,.66),rgba(4,8,18,.4) 55%,transparent)}
+.greet{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .7rem;min-height:1.6em;margin-bottom:1.5rem}
+.greet b{font:italic 400 1.5rem var(--serif)}
+.greet span{font:400 .76rem var(--mono);color:var(--acc)}
+.greet span::after{content:"";display:inline-block;width:.5em;height:1em;margin-left:.2em;vertical-align:-.15em;background:var(--acc);animation:blink 1s steps(1) infinite}
+.greet.done span::after{animation-iteration-count:4;animation-fill-mode:forwards}
+@keyframes blink{50%{opacity:0}}
+.kind{font:500 .68rem var(--mono);letter-spacing:.34em;text-transform:uppercase;color:var(--soft)}
+h1{margin:.5rem 0 0;font-family:var(--serif);font-weight:400}
+h1 .a{display:block;font-size:clamp(2.6rem,min(7vw,11vh),6.4rem);line-height:.95;letter-spacing:-.01em}
+h1 .b{display:block;font-size:clamp(5.4rem,min(17vw,27vh),15rem);line-height:.82;letter-spacing:-.025em}
+.tagline{margin-top:2rem;font:italic 400 clamp(1.5rem,2.8vw,2.4rem)/1.2 var(--serif);color:var(--acc)}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem;margin-top:1.6rem}
+.acts .pill{height:46px;padding:0 1.4rem}
+.or{font:500 .66rem var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--soft)}
+.or::after{content:"↓";display:inline-block;margin-left:.6rem;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(5px)}}
+.open{display:flex;align-items:center;gap:.6rem;margin-top:1.6rem;font:500 .66rem var(--mono);letter-spacing:.18em;text-transform:uppercase}
+.open i{width:8px;height:8px;border-radius:50%;background:#63e6a0;box-shadow:0 0 0 4px rgba(99,230,160,.2)}
 
-  /* stops */
-  .stop{display:grid;justify-items:center;padding:10vh var(--gr) 10vh var(--gl)}
-  #contact{min-height:var(--vh);align-content:center}
-  .panel{position:relative;width:min(100%,52rem);display:grid;gap:1rem;padding:clamp(1.25rem,3.2vw,2.3rem);border-radius:20px;
-    background:color-mix(in srgb,var(--acc) 6%,rgba(8,10,15,.82));border:1px solid color-mix(in srgb,var(--acc) 24%,rgba(243,242,238,.1));
-    -webkit-backdrop-filter:blur(18px) saturate(1.15);backdrop-filter:blur(18px) saturate(1.15);box-shadow:0 34px 90px -34px rgba(0,0,0,.85)}
-  .panel::before{content:"";position:absolute;top:-1px;left:clamp(1.25rem,3.2vw,2.3rem);width:72px;height:3px;border-radius:0 0 3px 3px;background:var(--acc);box-shadow:0 0 20px 3px var(--acc)}
-  .js .panel{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
-  .js .panel.in{opacity:1;transform:none}
-  .eyebrow{display:flex;align-items:center;gap:.6rem;font-family:var(--f-mono);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
-  .eyebrow b{font-weight:500;color:var(--acc)}
-  h2{font-family:var(--f-disp);font-stretch:114%;font-weight:800;font-size:clamp(1.6rem,3.2vw,2.5rem);line-height:1;letter-spacing:-.025em;text-wrap:balance}
-  .lede{color:var(--mut);max-width:62ch}
-  h3{font-size:1.05rem;font-weight:600;line-height:1.3}
-  h3 span{color:var(--mut);font-weight:400}
-  .sub{font-family:var(--f-mono);font-size:.68rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-top:.6rem}
-  .rows{border-top:1px solid var(--line)}
-  .rows li{display:grid;grid-template-columns:8.6rem minmax(0,1fr);gap:.2rem 1.4rem;padding:.9rem 0;border-bottom:1px solid var(--line)}
-  .when{font-family:var(--f-mono);font-size:.75rem;color:var(--mut);padding-top:.22rem;font-variant-numeric:tabular-nums}
-  .rows p{color:var(--mut);margin-top:.2rem}
-  .rows p b{color:var(--acc);font-weight:600}
-  @media(max-width:600px){.rows li{grid-template-columns:minmax(0,1fr)}.when{padding-top:0}}
-  .tags{font-family:var(--f-mono);font-size:.68rem;letter-spacing:.07em;text-transform:uppercase;color:var(--acc);margin-top:.15rem}
-  .builds{border-top:1px solid var(--line)}
-  .builds>li{border-bottom:1px solid var(--line)}
-  .builds summary{list-style:none;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem;align-items:start;padding:.95rem 0;cursor:pointer}
-  .builds summary::-webkit-details-marker{display:none}
-  .builds summary:hover h3{color:var(--acc)}
-  .builds h3{transition:color .2s}
-  .builds .short{color:var(--mut);margin-top:.3rem;max-width:66ch}
-  .builds .more{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);position:relative;margin-top:.1rem;transition:border-color .2s,transform .3s}
-  .builds .more::before,.builds .more::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:1.5px;background:var(--fg);transform:translate(-50%,-50%)}
-  .builds .more::after{transform:translate(-50%,-50%) rotate(90deg);transition:opacity .2s}
-  .builds summary:hover .more{border-color:var(--acc)}
-  .builds details[open] .more{transform:rotate(180deg);border-color:var(--acc)}
-  .builds details[open] .more::after{opacity:0}
-  .builds .body{padding:0 2.6rem 1.1rem 0;animation:open .35s cubic-bezier(.2,.7,.2,1)}
-  .builds .body>p{color:var(--mut);max-width:66ch}
-  @keyframes open{from{opacity:0;transform:translateY(-6px)}}
-  .hint{font-family:var(--f-mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
-  .builds .pts{display:grid;gap:.4rem;margin-top:.7rem;max-width:66ch}
-  .builds .pts li{position:relative;padding:0 0 0 1.1rem;border-bottom:0;color:var(--mut)}
-  .builds .pts li::before{content:"";position:absolute;left:0;top:.68em;width:.5rem;height:2px;background:var(--acc)}
-  .builds .pts b{color:var(--fg);font-weight:600}
-  .builds p:not(.tags){color:var(--mut);margin-top:.3rem;max-width:66ch}
-  .shelf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2rem;border-top:1px solid var(--line)}
-  .shelf li{padding:.8rem 0;border-bottom:1px solid var(--line);min-width:0}
-  .shelf h3{font-family:var(--f-mono);font-size:.7rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
-  .shelf p{margin-top:.25rem}
-  .shelf li:last-child:nth-child(odd){grid-column:1/-1}
-  @media(max-width:640px){.shelf{grid-template-columns:minmax(0,1fr)}}
-  .builds>li.flag{margin:.6rem calc(-1*clamp(.7rem,1.6vw,1.1rem));padding:0 clamp(.7rem,1.6vw,1.1rem);border:1px solid color-mix(in srgb,var(--acc) 45%,transparent);border-radius:14px;background:color-mix(in srgb,var(--acc) 9%,transparent);box-shadow:0 0 40px -18px var(--acc)}
-  .builds>li.flag h3{font-size:1.18rem}
-  .badge{display:inline-block;margin-bottom:.5rem;font-family:var(--f-mono);font-size:.6rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;background:var(--acc);color:var(--ink);padding:.18rem .55rem;border-radius:999px}
-  .jobs .tags{font-variant-numeric:tabular-nums}
+/* ---- the field card ---- */
+.card{position:relative;width:min(27rem,100% - 24px);margin:12vh 0 0 var(--gx);padding:20px 22px 12px;border-radius:18px;background:var(--glass);border:1px solid var(--line);box-shadow:0 30px 70px -30px rgba(0,0,0,.9);-webkit-backdrop-filter:blur(18px) saturate(1.15);backdrop-filter:blur(18px) saturate(1.15)}
+.js .card{position:fixed;z-index:12;left:var(--gx);top:calc(50% + 10px);margin:0;width:min(27rem,100% - 2*var(--gx));max-height:calc(100vh - 92px);overflow:auto;transform:translate(-34px,-50%);opacity:0;visibility:hidden;transition:opacity .35s,transform .45s,visibility 0s .45s;scrollbar-width:thin}
+.js .stop.on .card{opacity:1;visibility:visible;transform:translate(0,-50%);transition:opacity .5s,transform .7s cubic-bezier(.16,.9,.2,1)}
+.js body.tucked .stop .card{opacity:0;visibility:hidden;transform:translate(-34px,-50%)}
+.x{position:absolute;right:14px;top:14px;width:30px;height:30px;border-radius:9px;border:1px solid var(--line);background:rgba(255,255,255,.04);font-size:.8rem}
+html:not(.js) .x{display:none}
+.tag{padding-right:40px;font:500 .62rem/1.6 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
+.tag b{font-weight:600;color:var(--acc)}
+h2{margin-top:.5rem;font:400 3rem/.98 var(--serif);letter-spacing:-.008em;text-wrap:balance}
+h2 em{color:var(--acc)}
+.who{margin-top:.45rem;font-size:.84rem;color:var(--mut)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:.95rem;border-block:1px solid var(--line)}
+.duo>div{padding:.65rem 0 .7rem;min-width:0}
+.duo>div+div{border-left:1px solid var(--line);padding-left:1.1rem}
+.k{display:block;font:500 .58rem var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+.v{display:block;font:400 2.6rem/1.08 var(--serif);white-space:nowrap}
+.v small{font:400 .9rem var(--sans);color:var(--mut);margin-left:.15rem}
+.n{display:block;font:500 .57rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+figure{display:flex;align-items:center;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--line)}
+figure svg{flex:none;width:12.5rem;height:auto;overflow:visible}
+figcaption{font:500 .57rem/1.7 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+figcaption b{display:block;font-weight:600;color:var(--acc)}
+svg .ln{fill:none;stroke:rgba(255,255,255,.22);stroke-width:1.5}
+svg .dash{fill:none;stroke:rgba(255,255,255,.35);stroke-width:1.4;stroke-dasharray:3 4}
+svg .hot{fill:none;stroke:var(--acc);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+svg .node{fill:var(--bg);stroke:var(--acc);stroke-width:1.6}
+svg .dot{fill:var(--ink)}
+svg text{font-family:var(--mono);font-size:7.5px;letter-spacing:.08em;text-anchor:middle;fill:var(--mut)}
+svg text.big{font-family:var(--serif);font-size:22px;letter-spacing:0;fill:var(--ink)}
+svg .bar{fill:rgba(255,255,255,.16)}
+svg .bar.up{fill:var(--acc)}
+.js .card svg .d{stroke-dasharray:1;stroke-dashoffset:1}
+.js .stop.on .card svg .d{stroke-dashoffset:0;transition:stroke-dashoffset 1.6s .45s cubic-bezier(.4,0,.2,1)}
+.js .stop.on .card svg .g70{stroke-dashoffset:.3}
+.js .card svg .bar{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0)}
+.js .stop.on .card svg .bar{transform:none;transition:transform .9s .45s cubic-bezier(.2,.9,.2,1)}
+.js .stop.on .card svg .bar.up{transition-delay:.7s}
+.s{margin-top:.75rem;font-size:.93rem;line-height:1.6;color:var(--soft)}
+.s b{font-weight:600;color:var(--ink)}
+.line{margin-top:.8rem;padding-top:.65rem;border-top:1px solid var(--line);font:500 .57rem/1.9 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.line b{color:var(--soft)}
+details>summary{list-style:none;cursor:pointer}
+details>summary::-webkit-details-marker{display:none}
+.field{margin-top:.55rem;border-top:1px solid var(--line)}
+.field>summary{display:flex;align-items:center;gap:.6rem;padding:.7rem 0 .2rem;font:600 .62rem var(--mono);letter-spacing:.22em;text-transform:uppercase}
+.field>summary::before{content:"✳";color:var(--acc);transition:transform .35s}
+.field[open]>summary::before{transform:rotate(90deg)}
+.field>summary::after{content:"+";margin-left:auto;font-size:1rem;color:var(--mut)}
+.field[open]>summary::after{content:"−"}
+.field ul{display:grid;gap:.55rem;padding:.7rem 0 .4rem}
+.field li{position:relative;padding-left:1rem;font-size:.86rem;line-height:1.55;color:var(--soft)}
+.field li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border:1px solid var(--acc);transform:rotate(45deg)}
+.rows{margin-top:.9rem;border-top:1px solid var(--line)}
+.rows details{border-bottom:1px solid var(--line)}
+.rows summary{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.8rem;padding:.55rem 0}
+.rows summary b{display:block;font:400 1.3rem/1.15 var(--serif)}
+.rows summary small{display:block;font:500 .57rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.rows summary i{display:flex;align-items:center;gap:.6rem;font:500 .7rem var(--mono);font-style:normal;color:var(--mut)}
+.rows summary i::after{content:"+";display:grid;place-items:center;width:22px;height:22px;border-radius:7px;border:1px solid var(--line);color:var(--ink)}
+.rows details[open] summary i::after{content:"−";border-color:var(--acc);color:var(--acc)}
+.rows summary:hover b{color:var(--acc)}
+.rows p{padding:0 0 .7rem;font-size:.86rem;line-height:1.6;color:var(--soft)}
+.mail{display:block;margin-top:.9rem;font:italic 400 1.75rem/1.25 var(--serif);text-decoration:none;overflow-wrap:anywhere}
+.mail:hover{color:var(--acc)}
+.two{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.7rem}
+.foot{margin-top:.8rem;font:500 .56rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+@keyframes cardin{from{opacity:0;transform:translateY(16px)}}
+.js .stop.on .card>:not(.x){animation:cardin .6s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*70ms + 90ms)}
 
-  /* approach */
-  .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:12px;overflow:hidden}
-  .facts div{padding:.75rem .9rem;border-left:1px solid var(--line);min-width:0}
-  .facts div:first-child{border-left:0}
-  .facts dt{font-family:var(--f-mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
-  .facts dd{font-size:.9rem;line-height:1.35;margin-top:.25rem}
-  @media(max-width:760px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(3){border-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--line)}}
-  .ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2rem;border-top:1px solid var(--line)}
-  .ways li{padding:1rem 0;border-bottom:1px solid var(--line);min-width:0}
-  .ways p{color:var(--mut);margin-top:.3rem}
-  .ways .proof{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.05em;text-transform:uppercase;color:var(--acc);margin-top:.5rem}
-  @media(max-width:640px){.ways{grid-template-columns:minmax(0,1fr)}}
+/* ---- labels on the mountain ---- */
+.peaks{position:fixed;inset:0;z-index:2;pointer-events:none}
+.peak{position:absolute;left:0;top:0;display:grid;justify-items:center;gap:1px;background:none;border:0;padding:0;white-space:nowrap;text-shadow:0 1px 8px #000,0 0 3px #000;opacity:0;visibility:hidden;transition:opacity .4s,visibility 0s .4s}
+.peak.on{opacity:.82;visibility:visible;pointer-events:auto;transition:opacity .4s}
+.peak b{font:600 .62rem var(--sans);letter-spacing:.24em;text-transform:uppercase}
+.peak span{font:500 .6rem var(--mono);color:var(--acc)}
+.peak::after{content:"";width:1px;height:30px;background:linear-gradient(rgba(255,255,255,.8),rgba(255,255,255,0))}
+.peak.here{opacity:1}
+.peak.here b{background:var(--acc);color:#1a0d05;text-shadow:none;padding:.16rem .55rem;border-radius:4px}
 
-  /* ship */
-  .big{font-family:var(--f-disp);font-stretch:118%;font-weight:900;font-size:clamp(2.6rem,7vw,5rem);line-height:.9;letter-spacing:-.035em}
-  .mail{display:inline-block;font-family:var(--f-mono);font-size:clamp(1rem,1.6vw,1.2rem);text-decoration:none;border-bottom:1px solid var(--acc);overflow-wrap:anywhere}
-  .panel .btns{justify-content:flex-start;margin-top:0}
-  .label{display:flex;flex-wrap:wrap;gap:.4rem;font-family:var(--f-mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase}
-  .label span{border:1px solid var(--line);border-radius:999px;padding:.2rem .6rem;color:var(--mut)}
-  .label span b{color:var(--fg);font-weight:500}
+/* ---- instrument readout ---- */
+.hud{position:fixed;z-index:15;right:var(--gx);bottom:calc(env(safe-area-inset-bottom,0px) + 14px);display:flex;border:1px solid var(--line);border-radius:12px;background:var(--glass);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.c{display:grid;align-content:center;padding:.45rem .9rem;text-align:left;background:none;border:0;border-left:1px solid var(--line)}
+.c:first-child{border-left:0}
+.c small{font:500 .52rem var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+.c b{font:400 1.45rem/1.15 var(--serif);font-variant-numeric:tabular-nums;white-space:nowrap}
+.c b i{font:500 .6rem var(--mono);font-style:normal;color:var(--mut);margin-left:.15rem}
+button.c:hover b{color:var(--acc)}
+html:not(.js) .hud,html:not(.js) .prog{display:none}
+.back{position:fixed;z-index:14;left:var(--gx);bottom:14px;display:none}
+.js body.tucked .back{display:inline-flex}
+body.tucked{cursor:grab}
 
-  footer{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;justify-content:space-between;max-width:1320px;margin:0 auto;padding:1.4rem var(--gr) 3.4rem var(--gl);font-family:var(--f-mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
-  footer a{text-decoration:none}
-  footer a:hover{color:var(--fg)}
-  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .panel{opacity:1;transform:none}}
+@media(max-width:759px){
+  .js .card{width:min(27rem,66vw)}
+  .hero::before{inset:-6% -30%;background:radial-gradient(closest-side,rgba(4,8,18,.82),rgba(4,8,18,.66) 62%,transparent)}
+}
+@media(max-width:819px){
+  .hud{top:calc(env(safe-area-inset-top,0px) + 58px);bottom:auto;right:8px}
+  .hud .c.wide{display:none}
+  .c{padding:.3rem .65rem}.c b{font-size:1.15rem}
+}
+@media (max-width:759px) and (pointer:coarse),(max-width:559px){
+  .js .card{top:auto;bottom:8px;left:8px;right:8px;width:auto;max-height:54vh;max-height:54svh;transform:translateY(30px);padding:16px 16px 8px}
+  .js .stop.on .card{transform:none}
+  .js body.tucked .stop .card{transform:translateY(30px)}
+  .shade{background:linear-gradient(180deg,rgba(5,9,18,.6),rgba(5,9,18,.12) 30%,rgba(5,9,18,.2))}
+  h2{font-size:2.3rem}
+  .v{font-size:2rem}
+  figure svg{width:9.5rem}
+  .back{left:8px}
+  .hero{padding:110px 18px 40px}
+  .kind{letter-spacing:.22em}
+  .tag{letter-spacing:.11em}
+  .js .hero{top:52%}
+}
+@media(max-height:700px) and (min-width:560px){
+  .card{font-size:.95rem}
+  h2{font-size:2.5rem}.v{font-size:2.1rem}figure{padding:.55rem 0}figure svg{width:10.5rem}.s{margin-top:.55rem}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .card svg .d{stroke-dashoffset:0}.js .card svg .g70{stroke-dashoffset:.3}.js .card svg .bar{transform:none}}
 </style>
 </head>
 <body>
 
+<div class="loader" id="loader" aria-hidden="true"><b>Jadeja</b><i>the descent</i><s></s><span>Shaping the mountain</span></div>
 <canvas id="gl" aria-hidden="true"></canvas>
-<div class="veil" aria-hidden="true"></div>
+<div class="shade" aria-hidden="true"></div>
+<div class="peaks" id="peaks"></div>
+<div class="prog" id="prog" aria-hidden="true"></div>
 
-<header class="nav"><div class="in">
-  <a class="brand" href="#top"><svg viewBox="0 0 64 72" aria-hidden="true"><path d="M32 3 61 19.5V52.5L32 69 3 52.5V19.5ZM3 19.5 32 36 61 19.5M32 36V69" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/></svg><span>Chandradeepsinh <b>Jadeja</b></span></a>
-  <nav aria-label="Sections"><a href="#experience">Experience</a><a href="#approach">Approach</a><a href="#projects">Projects</a><a href="#skills">Skills</a></nav>
-  <a class="navbtn" href="#contact">Contact</a>
-</div></header>
-
-<p class="loc" aria-hidden="true"><i></i><span id="loc">Aisle A · Bay 001 · Dock</span></p>
+<header class="top">
+  <a class="brand" href="#summit">Chandradeepsinh <em>Jadeja</em></a>
+  <nav class="links" aria-label="Jump to"><a class="pill" href="#experience">Experience</a><a class="pill" href="#projects">Projects</a><a class="pill" href="#skills">Skills</a></nav>
+  <button class="pill" type="button" data-tour aria-pressed="false">▶ Tour</button>
+  <a class="pill fill" href="#contact">Contact</a>
+</header>
 
 <main id="top">
-  <section class="hero" data-stop="0">
-    <div class="mid">
-      <p class="status"><i></i>Open to 2027 roles · Boston, MA</p>
-      <h1>Chandradeepsinh <b>Jadeja</b></h1>
-      <p class="roles">Project Manager · Product Manager · Technical Program Manager · Product Developer</p>
-      <p class="pitch">I turn messy operations problems into <em>products that ship.</em></p>
-      <div class="btns"><a class="btn p" href="#contact">Get in touch</a><a class="btn" href="#experience">Walk the aisle ↓</a></div>
+
+<section class="stop on" id="summit" data-name="Summit" data-alt="6200" data-time="07:10">
+  <div class="hero">
+    <p class="greet" id="greet"><b id="hi">Hello.</b><span id="gline">Every summit starts at base camp.</span></p>
+    <p class="kind">Project · Product · Program management</p>
+    <h1><span class="a">Chandradeepsinh</span><span class="b">Jadeja</span></h1>
+    <p class="tagline">from the operations floor to products that ship</p>
+    <div class="acts"><button class="pill fill" type="button" data-tour aria-pressed="false">▶ Take the tour</button><span class="or">or scroll</span></div>
+    <p class="open"><i></i>Open to 2027 roles · Boston, MA</p>
+  </div>
+</section>
+
+<section class="stop" id="experience" data-name="Wollaston's" data-alt="5800" data-time="08:40">
+  <article class="card">
+    <button class="x" type="button" aria-label="Hide card">✕</button>
+    <p class="tag">Stop 01 · Experience · <b>5,800 m</b></p>
+    <h2>Running the <em>floor</em></h2>
+    <p class="who">Operations Manager · Wollaston's Market, West Village</p>
+    <div class="duo">
+      <div><span class="k">Margins</span><span class="v" data-n="40" data-suf="%">40%</span><span class="n">up to, new deli products</span></div>
+      <div><span class="k">Since</span><span class="v">2026</span><span class="n">Jan – present · Boston</span></div>
     </div>
-    <ul class="kpis" aria-label="Measured results">
-      <li><b>≤40%</b><span>margin lift on new products</span></li>
-      <li><b>~70%</b><span>forecast accuracy</span></li>
-      <li><b>+15%</b><span>on-time delivery</span></li>
-      <li><b>+25%</b><span>customer satisfaction</span></li>
-      <li><b>~7%</b><span>profit growth supported</span></li>
-    </ul>
-  </section>
+    <figure>
+      <svg viewBox="0 0 180 66" role="img" aria-label="Product margins rose up to 40 percent after new deli products"><path class="ln" d="M4 54H176"/><rect class="bar" x="32" y="30" width="34" height="24" rx="3"/><rect class="bar up" x="112" y="20" width="34" height="34" rx="3"/><path class="d hot" pathLength="1" d="M52 22C74 2 104 0 128 13"/><text x="49" y="64">BEFORE</text><text x="129" y="64">AFTER</text></svg>
+      <figcaption>Margin, with<b>new products</b></figcaption>
+    </figure>
+    <p class="s">I run <b>inventory, purchase orders and shifts</b>, and merchandise the new deli products that moved margins.</p>
+    <p class="s">AI tools turn sales data into <b>answers the team trusts</b>, with no manual report pulls.</p>
+    <details class="field"><summary>Field notes</summary><ul>
+      <li>Oversee store operations, inventory, purchase orders and shift scheduling day to day.</li>
+      <li>Grew product margins up to 40% by introducing and merchandising new deli products.</li>
+      <li>Used AI tools to analyze sales and inventory data and inform product and ordering decisions.</li>
+      <li>Built AI-assisted summaries so the team gets trusted answers from sales data without manual report pulls.</li>
+      <li>Coordinate staff and suppliers to keep the floor and deli running smoothly through peak hours.</li>
+    </ul></details>
+  </article>
+</section>
 
-  <section class="stop" id="experience" data-stop="1"><div class="panel">
-    <p class="eyebrow"><b>01</b>Experience</p>
-    <h2>Five stops, latest first.</h2>
-    <p class="lede">I came up on operations floors and in supply chains, where a late truck or a wrong order has a real cost. Most people call me Jade.</p>
-    <ol class="builds jobs">
-      <li><details>
-        <summary><span class="sum"><h3>Operations Manager <span>· Wollaston's Market, West Village</span></h3><p class="tags">Jan 2026 – Present · Boston, MA</p><p class="short">Run day-to-day store operations and grew product margins up to 40% with new deli products.</p></span><span class="more" aria-hidden="true"></span></summary>
-        <div class="body"><ul class="pts"><li><b>Oversee store operations,</b> inventory, purchase orders and shift scheduling day to day.</li><li><b>Grew product margins up to 40%</b> by introducing and merchandising new deli products.</li><li><b>Used AI tools to analyze sales and inventory data</b> and inform product and ordering decisions.</li><li><b>Built AI-assisted summaries</b> so the team gets trusted answers from sales data without manual report pulls.</li><li><b>Coordinate staff and suppliers</b> to keep the floor and deli running smoothly through peak hours.</li></ul></div>
-      </details></li>
-      <li><details>
-        <summary><span class="sum"><h3>Product Manager Intern <span>· IpserLab, LLC</span></h3><p class="tags">Apr 2026 – Jul 2026 · Remote</p><p class="short">Worked on a real estate product in active development, taking product direction straight from the CEO.</p></span><span class="more" aria-hidden="true"></span></summary>
-        <div class="body"><ul class="pts"><li><b>Contributed to a real estate product</b> with the team, joining meetings and sharing regular progress updates.</li><li><b>Took product direction and requirements directly from the CEO</b> on a project in active development.</li><li><b>Translated product direction into clear tasks</b> and tracked progress across priorities.</li><li><b>Used AI tools to synthesize market research</b> into clear product requirements.</li><li><b>Helped shape AI-enabled product features,</b> defining how the product turned user data into actionable insight.</li></ul></div>
-      </details></li>
-      <li><details>
-        <summary><span class="sum"><h3>Supply Chain Analyst <span>· Sitaram Petroleum</span></h3><p class="tags">Jun 2024 – Dec 2024 · Gujarat, India</p><p class="short">Built forecasting models reaching about 70% accuracy and cut delivery delays, supporting about 7% profit growth.</p></span><span class="more" aria-hidden="true"></span></summary>
-        <div class="body"><ul class="pts"><li><b>Built Excel forecasting models reaching about 70% forecast accuracy</b> from market and demand research.</li><li><b>Conducted market and demand research</b> to identify inventory gaps and align purchasing with forecasted needs.</li><li><b>Partnered with vendors and logistics teams</b> to streamline inbound and outbound scheduling.</li><li><b>Implemented process improvements</b> that reduced delivery delays and supported about 7% profit growth.</li></ul></div>
-      </details></li>
-      <li><details>
-        <summary><span class="sum"><h3>Project Manager <span>· DP Transport Co.</span></h3><p class="tags">Jun 2023 – Jun 2024 · Gujarat, India</p><p class="short">Improved on-time delivery about 15% and customer satisfaction about 25% by owning the daily dispatch plan.</p></span><span class="more" aria-hidden="true"></span></summary>
-        <div class="body"><ul class="pts"><li><b>Improved on-time delivery about 15%</b> by owning the daily dispatch plan and streamlining schedules and dispatch.</li><li><b>Lifted customer satisfaction about 25%</b> by leading field staff and vendors and tracking delivery commitments to completion.</li><li><b>Optimized delivery routes and load plans</b> to cut miles and improve efficiency.</li><li><b>Brought in new client accounts</b> while keeping delivery margins and costs aligned.</li><li><b>Kept delivery on a predictable cadence</b> by tracking milestones, dependencies and risks and giving stakeholders status updates.</li><li><b>Supported about 7% profit growth</b> overall.</li></ul></div>
-      </details></li>
-      <li><details>
-        <summary><span class="sum"><h3>Project Management Intern <span>· Metanoia Infotech</span></h3><p class="tags">Jan 2023 – May 2023 · Gujarat, India</p><p class="short">Supported logistics-system development with SQL reports and client dashboards.</p></span><span class="more" aria-hidden="true"></span></summary>
-        <div class="body"><ul class="pts"><li><b>Supported logistics-system development</b> to improve backend reporting and data access.</li><li><b>Wrote SQL queries and reports</b> to improve backend data access and visibility.</li><li><b>Created feature-specific dashboards</b> from client requirements to enhance data visibility.</li></ul></div>
-      </details></li>
-    </ol>
-    <p class="hint">Click a role to see everything I did there.</p>
-    <p class="sub">Education</p>
-    <ol class="rows">
-      <li><span class="when">Expected Dec 2026</span><div><h3>M.S. Informatics, Major in Cloud Computing <span>· Northeastern University, Boston, MA</span></h3><p>Relevant coursework: Cloud Computing, Project Management, AI Systems, Data Management.</p></div></li>
-      <li><span class="when">2022</span><div><h3>B.S. Information Technology <span>· Auro University, Gujarat, India</span></h3></div></li>
-    </ol>
-  </div></section>
+<section class="stop" id="ipserlab" data-name="IpserLab" data-alt="5350" data-time="10:05">
+  <article class="card">
+    <button class="x" type="button" aria-label="Hide card">✕</button>
+    <p class="tag">Stop 02 · Experience · <b>5,350 m</b></p>
+    <h2>The CEO's <em>brief</em></h2>
+    <p class="who">Product Manager Intern · IpserLab, LLC</p>
+    <div class="duo">
+      <div><span class="k">Direction from</span><span class="v">CEO</span><span class="n">first hand</span></div>
+      <div><span class="k">Working</span><span class="v">Remote</span><span class="n">Apr – Jul 2026</span></div>
+    </div>
+    <figure>
+      <svg viewBox="0 0 180 56" role="img" aria-label="CEO brief to clear tasks to tracked progress"><path class="ln" d="M34 20H76M104 20H146"/><path class="d hot" pathLength="1" d="M34 20H76"/><path class="d hot" pathLength="1" d="M104 20H146"/><circle class="node" cx="20" cy="20" r="12"/><circle class="node" cx="90" cy="20" r="12"/><circle class="node" cx="160" cy="20" r="12"/><circle class="dot" cx="20" cy="20" r="3"/><circle class="dot" cx="90" cy="20" r="3"/><circle class="dot" cx="160" cy="20" r="3"/><text x="20" y="48">BRIEF</text><text x="90" y="48">TASKS</text><text x="160" y="48">TRACKED</text></svg>
+      <figcaption>Direction into<b>clear work</b></figcaption>
+    </figure>
+    <p class="s">A real estate product in active development, with <b>requirements taken straight from the CEO</b>.</p>
+    <p class="s">I turned them into clear tasks and <b>tracked progress across priorities</b>.</p>
+    <details class="field"><summary>Field notes</summary><ul>
+      <li>Contributed to a real estate product with the team, joining meetings and sharing regular progress updates.</li>
+      <li>Took product direction and requirements directly from the CEO on a project in active development.</li>
+      <li>Translated product direction into clear tasks and tracked progress across priorities.</li>
+      <li>Used AI tools to synthesize market research into clear product requirements.</li>
+      <li>Helped shape AI-enabled product features, defining how the product turned user data into actionable insight.</li>
+    </ul></details>
+  </article>
+</section>
 
-  <section class="stop" id="approach" data-stop="2"><div class="panel">
-    <p class="eyebrow"><b>02</b>Approach</p>
-    <h2>What I bring to a product team.</h2>
-    <dl class="facts">
-      <div><dt>Roles</dt><dd>Project Manager · Product Manager · Technical Program Manager · Product Developer</dd></div>
-      <div><dt>Start</dt><dd>2027, after my M.S. in December 2026</dd></div>
-      <div><dt>Location</dt><dd>Boston, MA. Open to relocate.</dd></div>
-      <div><dt>Background</dt><dd>Supply chain, logistics, retail operations</dd></div>
-    </dl>
-    <ol class="ways">
-      <li><h3>I start from how the work actually happens</h3><p>I've run store operations, purchasing and dispatch myself, so I scope products around the people who will use them.</p><p class="proof">Wollaston's Market · DP Transport Co.</p></li>
-      <li><h3>I check the numbers before the opinions</h3><p>I built forecasting models and dashboards so decisions rest on data the whole team can see.</p><p class="proof">~70% forecast accuracy at Sitaram Petroleum</p></li>
-      <li><h3>I turn a fuzzy goal into a clear spec</h3><p>I define the user journey, the data flow and the edge cases, like a manual fallback when an integration fails.</p><p class="proof">PRISERE · requirements from the CEO at IpserLab</p></li>
-      <li><h3>I follow through to a measured result</h3><p>I stay with a change until it shows up in the numbers, not just until it launches.</p><p class="proof">+15% on-time delivery · +25% customer satisfaction · up to 40% margin lift</p></li>
-    </ol>
-  </div></section>
+<section class="stop" id="sitaram" data-name="Sitaram" data-alt="4900" data-time="11:50">
+  <article class="card">
+    <button class="x" type="button" aria-label="Hide card">✕</button>
+    <p class="tag">Stop 03 · Experience · <b>4,900 m</b></p>
+    <h2>Reading <em>demand</em></h2>
+    <p class="who">Supply Chain Analyst · Sitaram Petroleum, Gujarat</p>
+    <div class="duo">
+      <div><span class="k">Forecast</span><span class="v" data-n="70" data-pre="~" data-suf="%">~70%</span><span class="n">accuracy</span></div>
+      <div><span class="k">Profit</span><span class="v" data-n="7" data-pre="~" data-suf="%">~7%</span><span class="n">growth supported</span></div>
+    </div>
+    <figure>
+      <svg viewBox="0 0 120 62" role="img" aria-label="About 70 percent forecast accuracy" style="width:8.5rem"><path class="ln" style="stroke-width:7" d="M14 54A46 46 0 0 1 106 54"/><path class="d hot g70" style="stroke-width:7" pathLength="1" d="M14 54A46 46 0 0 1 106 54"/><text class="big" x="60" y="52">~70%</text></svg>
+      <figcaption>Excel models from<b>market research</b>Jun – Dec 2024</figcaption>
+    </figure>
+    <p class="s">Demand research showed <b>where stock ran short</b>, so purchasing could follow the forecast.</p>
+    <p class="s">Tighter scheduling with vendors and logistics <b>cut delivery delays</b>.</p>
+    <details class="field"><summary>Field notes</summary><ul>
+      <li>Built Excel forecasting models reaching about 70% forecast accuracy from market and demand research.</li>
+      <li>Conducted market and demand research to identify inventory gaps and align purchasing with forecasted needs.</li>
+      <li>Partnered with vendors and logistics teams to streamline inbound and outbound scheduling.</li>
+      <li>Implemented process improvements that reduced delivery delays and supported about 7% profit growth.</li>
+    </ul></details>
+  </article>
+</section>
 
-  <section class="stop" id="projects" data-stop="3"><div class="panel">
-    <p class="eyebrow"><b>03</b>Projects</p>
-    <h2>Five builds, flagship first.</h2>
-    <ol class="builds">
-      <li class="flag"><details open>
-        <summary><span class="sum"><span class="badge">Flagship project</span><h3>Feminine Intelligence Agency (FIA) Scenario Pipeline <span>· Sponsored · 2026</span></h3><p class="tags">AI pipeline · Python · Claude API</p><p class="short">An end-to-end Python and Claude API pipeline that generates the test scenarios used to score whether AI chatbots flag the early warning signs of a manipulative relationship.</p></span><span class="more" aria-hidden="true"></span></summary>
-        <div class="body"><p>A people-centred project. Women increasingly ask AI chatbots for relationship advice, and early warning signs are small and easy to explain away. My job is to design the scenario grid from the sponsor's inputs and generate the scenarios.</p><ul class="pts"><li><b>Built an end-to-end Python + Claude API pipeline</b> that generates the scenarios and answer keys used to score whether AI chatbots flag early warning signs in relationship scenarios.</li><li><b>Designed a balanced, governed scenario dataset</b> across 17 partner types and 21 cultures, flagging impossible combinations to keep the data clean and representative.</li><li><b>Defined clear acceptance criteria:</b> 280–340 word test scenarios with answer keys of 6–10 tagged quotes, so every model response can be scored objectively.</li><li><b>Turned a fuzzy research goal into a repeatable, data-driven evaluation</b> by translating the sponsor's inputs into a structured scenario grid and requirements.</li><li><b>Built in quality control:</b> about 40 automated checks on voice, exact quotes, tag rules and uniqueness, with up to two automatic fix rounds before a draft is rejected.</li><li><b>Where it stands:</b> a 170-scenario grid is built and a 34-scenario pilot is next. 130 automated tests pass.</li></ul></div>
-      </details></li>
-      <li><details>
-        <summary><span class="sum"><h3>PRISERE, AI Risk Intelligence Platform <span>· Sponsored</span></h3><p class="tags">Product management · Business analysis</p><p class="short">Led product and business analysis for a small-business resilience and risk intelligence platform.</p></span><span class="more" aria-hidden="true"></span></summary>
-        <div class="body"><ul class="pts"><li><b>Led product and business analysis</b> for a small-business resilience and risk intelligence platform.</li><li><b>Defined the end-to-end user journey</b> from onboarding and business profiling to scenario analysis and reporting.</li><li><b>Scoped a privacy-first data flow</b> retaining only derived risk outputs instead of raw financial records.</li><li><b>Specified a QuickBooks API intake</b> with a manual-upload fallback and prioritized the dashboard risk indicators.</li></ul></div>
-      </details></li>
-      <li><details>
-        <summary><span class="sum"><h3>Logistics Booking Website <span>· Web project</span></h3><p class="tags">SQL Server · Firebase · Dashboards</p><p class="short">Backend reporting and dashboards for a logistics booking tool.</p></span><span class="more" aria-hidden="true"></span></summary>
-        <div class="body"><ul class="pts"><li><b>Built backend reporting and data access,</b> backed by SQL Server, with feature dashboards so the team could see activity without requesting a report.</li></ul></div>
-      </details></li>
-      <li><details>
-        <summary><span class="sum"><h3>Logistics Management App <span>· Academic</span></h3><p class="tags">Android · Java · Firebase</p><p class="short">An Android app built around a logistics dashboard, from brief to working features.</p></span><span class="more" aria-hidden="true"></span></summary>
-        <div class="body"><ul class="pts"><li><b>Gathered requirements and wrote user stories,</b> then built an Android app around a logistics dashboard, from brief to working features.</li></ul></div>
-      </details></li>
-      <li><details>
-        <summary><span class="sum"><h3>Demand Forecasting Models <span>· Supply chain analytics</span></h3><p class="tags">Advanced Excel · Forecasting</p><p class="short">Excel forecasting models reaching about 70% accuracy, used to align purchasing with real demand.</p></span><span class="more" aria-hidden="true"></span></summary>
-        <div class="body"><ul class="pts"><li><b>Built Excel forecasting models reaching about 70% accuracy</b> and used them to align purchasing with real demand.</li></ul></div>
-      </details></li>
-    </ol>
-    <p class="hint">Click a project to see the details.</p>
-  </div></section>
+<section class="stop" id="dp" data-name="DP Transport" data-alt="4450" data-time="13:30">
+  <article class="card">
+    <button class="x" type="button" aria-label="Hide card">✕</button>
+    <p class="tag">Stop 04 · Experience · <b>4,450 m</b></p>
+    <h2>On time, <em>every day</em></h2>
+    <p class="who">Project Manager · DP Transport Co., Gujarat</p>
+    <div class="duo">
+      <div><span class="k">On-time delivery</span><span class="v" data-n="15" data-pre="+" data-suf="%">+15%</span><span class="n">about</span></div>
+      <div><span class="k">Satisfaction</span><span class="v" data-n="25" data-pre="+" data-suf="%">+25%</span><span class="n">customers, about</span></div>
+    </div>
+    <figure>
+      <svg viewBox="0 0 180 56" role="img" aria-label="A winding route replaced by a shorter one"><path class="dash" d="M6 46 30 12 46 44 70 6 96 42 118 10 150 36 174 8"/><path class="d hot" pathLength="1" d="M6 46C34 44 46 28 74 28S116 32 136 24 160 12 174 8"/><circle class="node" cx="6" cy="46" r="4"/><circle class="node" cx="74" cy="28" r="4"/><circle class="node" cx="174" cy="8" r="4"/></svg>
+      <figcaption>Routes and loads<b>fewer miles</b>Jun 2023 – Jun 2024</figcaption>
+    </figure>
+    <p class="s">I owned the <b>daily dispatch plan</b> and led field staff and vendors.</p>
+    <p class="s">Every delivery commitment was <b>tracked to completion</b>, with stakeholders kept informed.</p>
+    <details class="field"><summary>Field notes</summary><ul>
+      <li>Improved on-time delivery about 15% by owning the daily dispatch plan and streamlining schedules and dispatch.</li>
+      <li>Lifted customer satisfaction about 25% by leading field staff and vendors and tracking delivery commitments to completion.</li>
+      <li>Optimized delivery routes and load plans to cut miles and improve efficiency.</li>
+      <li>Brought in new client accounts while keeping delivery margins and costs aligned.</li>
+      <li>Kept delivery on a predictable cadence by tracking milestones, dependencies and risks and giving stakeholders status updates.</li>
+      <li>Supported about 7% profit growth overall.</li>
+    </ul></details>
+  </article>
+</section>
 
-  <section class="stop" id="skills" data-stop="4"><div class="panel">
-    <p class="eyebrow"><b>04</b>Skills</p>
-    <h2>Seven aisles of tools and methods.</h2>
-    <ul class="shelf">
-      <li><h3>Languages &amp; web</h3><p>Python · SQL · Java · C# · JavaScript · HTML/CSS</p></li>
-      <li><h3>Data &amp; databases</h3><p>MySQL · BigQuery · Microsoft SQL Server · SSMS · Firebase · Supabase · Data warehousing</p></li>
-      <li><h3>Analytics &amp; BI</h3><p>Advanced Excel · Power BI · Tableau · Google Sheets · KPI &amp; outcome metrics</p></li>
-      <li><h3>Cloud &amp; dev</h3><p>AWS (S3) · .NET · AngularJS · REST APIs · Google Maps API · QuickBooks API · Android Studio · Visual Studio</p></li>
-      <li><h3>Product &amp; delivery</h3><p>Requirements · User stories · Acceptance criteria · Roadmaps · OKRs · Prioritization (RICE, MoSCoW) · Jira · Asana · Figma · Agile / Scrum</p></li>
-      <li><h3>Supply chain &amp; ops</h3><p>SAP (ERP) · ERP, TMS, WMS · S&amp;OP · Forecasting · Demand planning · Data quality · Governance</p></li>
-      <li><h3>AI</h3><p>LLM evaluation · Prompting · Claude API · AI-assisted analysis</p></li>
-    </ul>
-  </div></section>
+<section class="stop" id="trailhead" data-name="Trailhead" data-alt="4000" data-time="15:00">
+  <article class="card">
+    <button class="x" type="button" aria-label="Hide card">✕</button>
+    <p class="tag">Stop 05 · Where it started · <b>4,000 m</b></p>
+    <h2>The <em>trailhead</em></h2>
+    <p class="who">Project Management Intern · Metanoia Infotech, Gujarat</p>
+    <div class="duo">
+      <div><span class="k">Now finishing</span><span class="v">M.S.</span><span class="n">Informatics · Dec 2026</span></div>
+      <div><span class="k">First degree</span><span class="v">B.S.</span><span class="n">IT · 2022</span></div>
+    </div>
+    <figure>
+      <svg viewBox="0 0 180 52" role="img" aria-label="B.S. in 2022, Metanoia in 2023, M.S. in 2026" style="width:100%"><path class="ln" d="M14 24H166"/><path class="d hot" pathLength="1" d="M14 24H166"/><circle class="node" cx="14" cy="24" r="5"/><circle class="node" cx="90" cy="24" r="5"/><circle class="node" cx="166" cy="24" r="5"/><text x="14" y="10">2022</text><text x="90" y="10">2023</text><text x="166" y="10">2026</text><text x="14" y="44">AURO</text><text x="90" y="44">METANOIA</text><text x="166" y="44">NORTHEASTERN</text></svg>
+    </figure>
+    <p class="s">It began with <b>SQL reports and client dashboards</b> for a logistics system.</p>
+    <p class="s">Now: <b>cloud computing</b> at Northeastern University, Boston.</p>
+    <details class="field"><summary>Field notes</summary><ul>
+      <li>Supported logistics-system development to improve backend reporting and data access.</li>
+      <li>Wrote SQL queries and reports to improve backend data access and visibility.</li>
+      <li>Created feature-specific dashboards from client requirements to enhance data visibility.</li>
+      <li>M.S. Informatics, Major in Cloud Computing, Northeastern University, Boston, MA. Expected Dec 2026. Coursework: Cloud Computing, Project Management, AI Systems, Data Management.</li>
+      <li>B.S. Information Technology, Auro University, Gujarat, India, 2022.</li>
+    </ul></details>
+  </article>
+</section>
 
-  <section class="stop" id="contact" data-stop="5"><div class="panel">
-    <p class="eyebrow"><b>05</b>Ship</p>
-    <p class="big">Let's talk.</p>
-    <p class="lede">Looking for product, program, or product-developer roles with a 2027 start. Based in Boston and happy to relocate.</p>
-    <div><a class="mail" id="mail" href="mailto:jadejadeja07@gmail.com">jadejadeja07@gmail.com</a></div>
-    <div class="btns"><button class="btn p" type="button" id="copy">Copy email</button><a class="btn" href="https://www.linkedin.com/in/chandradeepsinh-jadeja" target="_blank" rel="noopener">LinkedIn ↗</a></div>
-    <p class="label"><span>Ship to <b>your product team</b></span><span>Service <b>priority</b></span><span>Start <b>2027</b></span></p>
-  </div></section>
+<section class="stop" id="projects" data-name="FIA Pipeline" data-alt="3550" data-time="16:40">
+  <article class="card">
+    <button class="x" type="button" aria-label="Hide card">✕</button>
+    <p class="tag">Stop 06 · Flagship project · <b>3,550 m</b></p>
+    <h2>Testing the <em>AI</em></h2>
+    <p class="who">Feminine Intelligence Agency (FIA) Scenario Pipeline · Sponsored, 2026</p>
+    <div class="duo">
+      <div><span class="k">Partner types</span><span class="v" data-n="17">17</span><span class="n">balanced grid</span></div>
+      <div><span class="k">Cultures</span><span class="v" data-n="21">21</span><span class="n">governed data</span></div>
+    </div>
+    <figure>
+      <svg viewBox="0 0 184 46" role="img" aria-label="Design grid, profile, generate, check, answer key" style="width:100%"><path class="ln" d="M12 18H172"/><path class="d hot" pathLength="1" d="M12 18H172"/><circle class="node" cx="12" cy="18" r="6"/><circle class="node" cx="52" cy="18" r="6"/><circle class="node" cx="92" cy="18" r="6"/><circle class="node" cx="132" cy="18" r="6"/><circle class="node" cx="172" cy="18" r="6"/><circle class="dot" cy="18" r="3"><animate attributeName="cx" values="12;172" dur="3.6s" repeatCount="indefinite"/></circle><text x="12" y="40">GRID</text><text x="52" y="40">PROFILE</text><text x="92" y="40">GENERATE</text><text x="132" y="40">CHECK</text><text x="172" y="40">KEY</text></svg>
+    </figure>
+    <p class="s">Do AI chatbots notice the <b>early warning signs</b> of a manipulative relationship?</p>
+    <p class="s">My Python + Claude API pipeline <b>writes the test scenarios and answer keys</b> that find out.</p>
+    <p class="line"><b>~40</b> automated checks · <b>130</b> tests passing</p>
+    <details class="field"><summary>Field notes</summary><ul>
+      <li>Built an end-to-end Python + Claude API pipeline that generates the scenarios and answer keys used to score whether AI chatbots flag early warning signs in relationship scenarios.</li>
+      <li>Designed a balanced, governed scenario dataset across 17 partner types and 21 cultures, flagging impossible combinations to keep the data clean and representative.</li>
+      <li>Defined clear acceptance criteria: 280–340 word test scenarios with answer keys of 6–10 tagged quotes, so every model response can be scored objectively.</li>
+      <li>Turned a fuzzy research goal into a repeatable, data-driven evaluation by translating the sponsor's inputs into a structured scenario grid and requirements.</li>
+      <li>Built in quality control: about 40 automated checks on voice, exact quotes, tag rules and uniqueness, with up to two automatic fix rounds before a draft is rejected.</li>
+      <li>Where it stands: a 170-scenario grid is built and a 34-scenario pilot is next.</li>
+    </ul></details>
+  </article>
+</section>
+
+<section class="stop" id="builds" data-name="More builds" data-alt="3100" data-time="18:00">
+  <article class="card">
+    <button class="x" type="button" aria-label="Hide card">✕</button>
+    <p class="tag">Stop 07 · Projects · <b>3,100 m</b></p>
+    <h2>Other <em>builds</em></h2>
+    <p class="who">Open one for the detail.</p>
+    <div class="rows">
+      <details name="build"><summary><span><b>PRISERE</b><small>AI risk intelligence · Product &amp; business analysis</small></span><i></i></summary><p>Led product and business analysis for a small-business resilience and risk intelligence platform. Defined the user journey from onboarding and business profiling to scenario analysis and reporting, scoped a privacy-first data flow that keeps only derived risk outputs, and specified a QuickBooks API intake with a manual-upload fallback and prioritized dashboard risk indicators.</p></details>
+      <details name="build"><summary><span><b>Logistics booking site</b><small>SQL Server · Firebase · Dashboards</small></span><i></i></summary><p>Built backend reporting and data access, backed by SQL Server, with feature dashboards so the team could see activity without requesting a report.</p></details>
+      <details name="build"><summary><span><b>Logistics mobile app</b><small>Android · Java · Firebase · Academic</small></span><i></i></summary><p>Gathered requirements and wrote user stories, then built an Android app around a logistics dashboard, from brief to working features.</p></details>
+      <details name="build"><summary><span><b>Demand forecasting</b><small>Advanced Excel</small></span><i></i></summary><p>Built Excel forecasting models reaching about 70% accuracy and used them to align purchasing with real demand.</p></details>
+    </div>
+  </article>
+</section>
+
+<section class="stop" id="skills" data-name="Pack list" data-alt="2650" data-time="19:10">
+  <article class="card">
+    <button class="x" type="button" aria-label="Hide card">✕</button>
+    <p class="tag">Stop 08 · Skills · <b>2,650 m</b></p>
+    <h2>The <em>pack list</em></h2>
+    <p class="who">What I carry. Open a pocket.</p>
+    <div class="rows">
+      <details name="pack" open><summary><span><b>Product &amp; delivery</b></span><i>10</i></summary><p>Requirements · User stories · Acceptance criteria · Roadmaps · OKRs · Prioritization (RICE / MoSCoW) · Jira · Asana · Figma · Agile / Scrum</p></details>
+      <details name="pack"><summary><span><b>Supply chain &amp; ops</b></span><i>9</i></summary><p>SAP (ERP) · ERP · TMS · WMS · S&amp;OP · Forecasting · Demand planning · Data quality · Governance</p></details>
+      <details name="pack"><summary><span><b>AI</b></span><i>4</i></summary><p>LLM evaluation · Prompting · Claude API · AI-assisted analysis</p></details>
+      <details name="pack"><summary><span><b>Analytics &amp; BI</b></span><i>5</i></summary><p>Advanced Excel · Power BI · Tableau · Google Sheets · KPI &amp; outcome metrics</p></details>
+      <details name="pack"><summary><span><b>Data &amp; databases</b></span><i>7</i></summary><p>MySQL · BigQuery · Microsoft SQL Server · SSMS · Firebase · Supabase · Data warehousing</p></details>
+      <details name="pack"><summary><span><b>Languages &amp; web</b></span><i>6</i></summary><p>Python · SQL · Java · C# · JavaScript · HTML / CSS</p></details>
+      <details name="pack"><summary><span><b>Cloud &amp; dev</b></span><i>8</i></summary><p>AWS (S3) · .NET · AngularJS · REST APIs · Google Maps API · QuickBooks API · Android Studio · Visual Studio</p></details>
+    </div>
+  </article>
+</section>
+
+<section class="stop" id="contact" data-name="Base camp" data-alt="2200" data-time="21:00">
+  <article class="card">
+    <button class="x" type="button" aria-label="Hide card">✕</button>
+    <p class="tag">Base camp · Contact · <b>2,200 m</b></p>
+    <h2>Radio <em>base camp</em></h2>
+    <p class="who">Looking for project, product, program or product-developer roles.</p>
+    <div class="duo">
+      <div><span class="k">Start</span><span class="v">2027</span><span class="n">after my M.S.</span></div>
+      <div><span class="k">Based in</span><span class="v">Boston</span><span class="n">open to relocate</span></div>
+    </div>
+    <a class="mail" id="mail" href="mailto:jadejadeja07@gmail.com">jadejadeja07@gmail.com</a>
+    <div class="two"><button class="pill fill" type="button" id="copy">Copy email</button><a class="pill" href="https://www.linkedin.com/in/chandradeepsinh-jadeja" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+    <details class="field"><summary>How I work</summary><ul>
+      <li><b>Scout.</b> I start from how the work actually happens. I've run store operations, purchasing and dispatch myself.</li>
+      <li><b>Measure.</b> I check the numbers before the opinions, with forecasting models and dashboards the team can see.</li>
+      <li><b>Plan.</b> I turn a fuzzy goal into a clear spec: user journey, data flow and edge cases.</li>
+      <li><b>Deliver.</b> I stay with a change until it shows up in the numbers.</li>
+    </ul></details>
+    <p class="foot">© <span id="yr">2026</span> Chandradeepsinh Jadeja</p>
+  </article>
+</section>
 </main>
 
-<footer><span>© <span id="yr">2026</span> Chandradeepsinh Jadeja</span><a href="#top">Back to the dock ↑</a></footer>
+<div class="hud" role="group" aria-label="Readout">
+  <div class="c"><small>Altitude</small><b><span id="hAlt">6,200</span><i>m</i></b></div>
+  <div class="c wide"><small>Stop</small><b><span id="hStop">0</span><i>/ 9</i></b></div>
+  <div class="c wide"><small>Local time</small><b id="hTime">07:10</b></div>
+  <button class="c" type="button" id="hSeason" title="Change season"><small>Season ↻</small><b id="hSeasonV">Winter</b></button>
+</div>
+<button class="pill back" type="button" id="back">◧ Show the card</button>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
@@ -324,161 +473,572 @@ function clamp(x,a,b){return x<a?a:x>b?b:x}
 function lerp(a,b,t){return a+(b-a)*t}
 function ss(a,b,x){var t=clamp((x-a)/(b-a),0,1);return t*t*(3-2*t)}
 function rng(s){return function(){s=s+0x6D2B79F5|0;var t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+var qs=null;try{qs=new URLSearchParams(location.search)}catch(e){}
 
-var cv=$('#gl'),loc=$('#loc'),stops=$$('[data-stop]'),navA=$$('.nav nav a'),panels=$$('.panel');
-var NAMES=['Dock','Experience','Approach','Projects','Skills','Ship'],NAVID=['','experience','approach','projects','skills','contact'];
+var stops=$$('.stop'),N_STOP=stops.length;
+var NAME=stops.map(function(s){return s.getAttribute('data-name')}),ALT=stops.map(function(s){return +s.getAttribute('data-alt')});
+var MINS=stops.map(function(s){var t=s.getAttribute('data-time').split(':');return +t[0]*60+ +t[1]});
 $('#yr').textContent=new Date().getFullYear();
 
-/* ---------- the colour journey: one hue per stop, blended along the walk ---------- */
-var STOPS=[[24,100,58],[346,100,66],[280,100,70],[226,100,64],[190,90,50],[156,72,46]],NL=400;
-var LS=new Float32Array(NL*3),LL=new Float32Array(NL*3);
-function hsl(h,s,l){h=((h%360)+360)%360/360;s/=100;l/=100;var q=l<.5?l*(1+s):l+s-l*s,p=2*l-q;
-  function f(t){t=((t%1)+1)%1;return t<1/6?p+(q-p)*6*t:t<.5?q:t<2/3?p+(q-p)*(2/3-t)*6:p}return[f(h+1/3),f(h),f(h-1/3)]}
-function s2l(v){return v<=.04045?v/12.92:Math.pow((v+.055)/1.055,2.4)}
-(function(){var n=STOPS.length-1,i,t,k,a,b,dh,c,j;
-  for(i=0;i<NL;i++){t=i/(NL-1)*n;k=Math.min(n-1,Math.floor(t));t-=k;a=STOPS[k];b=STOPS[k+1];dh=((b[0]-a[0]+540)%360)-180;
-    c=hsl(a[0]+dh*t,lerp(a[1],b[1],t),lerp(a[2],b[2],t));for(j=0;j<3;j++){LS[i*3+j]=c[j];LL[i*3+j]=s2l(c[j])}}})();
-function ci(c){return clamp(Math.round(c/(STOPS.length-1)*(NL-1)),0,NL-1)*3}
+var mo=new Date().getMonth(),ORDER=['winter','spring','summer','autumn'];
+var season=mo===11||mo<2?'winter':mo<5?'spring':mo<8?'summer':'autumn';
+var q=qs&&qs.get('season')||store('jade-season');
+if(ORDER.indexOf(q)>=0)season=q;
 
-/* ---------- measurement ---------- */
-var M={W:1,H:1,mids:[],max:1};
+/* ================= the mountain ================= */
+var SC=null,goTo;
+function buildScene(){
+  var THREE=W.THREE,cv=$('#gl');if(!THREE||!cv)return null;
+  var R;try{R=new THREE.WebGLRenderer({canvas:cv,antialias:true,powerPreference:'high-performance'})}catch(e){return null}
+  if(!R.getContext())return null;
+  var small=W.innerWidth<760;
+  R.outputEncoding=THREE.sRGBEncoding;
+  R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.shadowMap.autoUpdate=false;
+  var scene=new THREE.Scene();scene.fog=new THREE.Fog(0xbfe3fb,100,470);
+  var cam=new THREE.PerspectiveCamera(40,1,1,1600);
+  function V(x,y,z){return new THREE.Vector3(x,y,z)}
+  function C(h){return new THREE.Color(h)}
+  function lin(h){var c=new THREE.Color(h);c.convertSRGBToLinear();return c}
+  function std(h,extra){var o={color:lin(h),roughness:.9,metalness:0};if(extra)for(var k in extra)o[k]=extra[k];return new THREE.MeshStandardMaterial(o)}
+
+  /* ---- height field ---- */
+  var PERM=new Uint8Array(512);(function(){var r=rng(7),p=[],i,j,t;for(i=0;i<256;i++)p[i]=i;for(i=255;i>0;i--){j=Math.floor(r()*(i+1));t=p[i];p[i]=p[j];p[j]=t}for(i=0;i<512;i++)PERM[i]=p[i&255]})();
+  function vn(x,y){var X=Math.floor(x),Y=Math.floor(y),fx=x-X,fy=y-Y;X&=255;Y&=255;var u=fx*fx*(3-2*fx),v=fy*fy*(3-2*fy),a=PERM[PERM[X]+Y],b=PERM[PERM[X+1]+Y],c=PERM[PERM[X]+Y+1],d=PERM[PERM[X+1]+Y+1];return(a+(b-a)*u+(c-a)*v+(a-b-c+d)*u*v)/255}
+  function mf(x,y){var s=0,a=.52,f=1,p=1,o,n;for(o=0;o<5;o++){n=1-Math.abs(vn(x*f+o*19.1,y*f+o*7.7)*2-1);n*=n;s+=n*a*(o?p:1);p=Math.min(1,n*1.5);f*=2.07;a*=.52}return s}
+  function rawH(x,z){
+    var r=Math.sqrt(x*x+z*z),th=Math.atan2(x,z);
+    var wx=x+(vn(x*.045+5,z*.045+1)-.5)*13,wz=z+(vn(x*.045+9,z*.045+7)-.5)*13;
+    var arete=1+.21*Math.cos(3*Math.atan2(wx,wz)+.35);
+    var core=Math.pow(Math.max(0,1-Math.sqrt(wx*wx+wz*wz)*arete/86),1.6)*62;
+    var h=core+(mf(wx*.052,wz*.052)-.42)*(9+core*.34)+(vn(x*.31,z*.31)-.5)*1.2;
+    h+=9*Math.exp(-r*r/30);
+    var front=Math.max(0,Math.cos(th));
+    h+=ss(56,98,r)*Math.max(0,mf(x*.022+31,z*.022+13)-.3)*50*(1-.78*front*front);
+    var e=ss(114,129,Math.max(Math.abs(x),Math.abs(z)));
+    return h*(1-e)-6*e;
+  }
+  var SUM={x:0,z:0,y:-1e9},i,j,k;
+  for(i=-12;i<=12;i++)for(j=-12;j<=12;j++){var hh=rawH(i*.4,j*.4);if(hh>SUM.y)SUM={x:i*.4,z:j*.4,y:hh}}
+
+  var TT=[0,.1,.2,.3,.39,.49,.6,.71,.83,.95];
+  function trailXZ(t){var r=54*t+.15,phi=.62*Math.sin(t*Math.PI*6.2)*Math.min(1,t*4)*(1-.25*t)+.05,m=1-Math.min(1,t*6);return[Math.sin(phi)*r+SUM.x*m,Math.cos(phi)*r+SUM.z*m]}
+  var camp=TT.map(function(t,n){if(!n)return V(SUM.x,SUM.y,SUM.z);var p=trailXZ(t);return V(p[0],rawH(p[0],p[1]),p[1])});
+  function terrH(x,z){
+    var h=rawH(x,z);
+    for(var c=1;c<camp.length;c++){var dx=x-camp[c].x,dz=z-camp[c].z,d=dx*dx+dz*dz;if(d<13){var w=1-ss(1.1,3.6,Math.sqrt(d));h=h*(1-w)+camp[c].y*w}}
+    return h;
+  }
+
+  /* ---- terrain with per-pixel rock, snow and vegetation ---- */
+  var Q=small?190:320,geo=new THREE.PlaneGeometry(260,260,Q,Q);geo.rotateX(-Math.PI/2);
+  var pa=geo.attributes.position;for(i=0;i<pa.count;i++)pa.setY(i,terrH(pa.getX(i),pa.getZ(i)));
+  geo.computeVertexNormals();
+  var SEA={
+    winter:{snow:17,tree:19,snowC:'#c6d3ec',rockA:'#3d3e4b',rockB:'#716a6b',g1:'#aebbd4',g2:'#7f8ca8',trees:['#1f3a36','#28463f','#182f2e'],wx:{n:900,c:'#ffffff',s:.34,fall:3.4,sway:1.2,kind:0}},
+    spring:{snow:31,tree:24,snowC:'#d8e2f6',rockA:'#47424a',rockB:'#857870',g1:'#6f9b44',g2:'#45702f',trees:['#3f7a3c','#5f9645','#315f37','#e7a0b8'],wx:{n:360,c:'#ffc2d4',s:.5,fall:1.6,sway:2.6,kind:1}},
+    summer:{snow:40,tree:27,snowC:'#dde6f8',rockA:'#453f40',rockB:'#897766',g1:'#4f7f35',g2:'#2f5627',trees:['#24522c','#326636','#1b4023'],wx:{n:220,c:'#ffe58a',s:.42,fall:-.15,sway:1.5,kind:2}},
+    autumn:{snow:33,tree:23,snowC:'#d6deef',rockA:'#46393c',rockB:'#86716a',g1:'#a9773a',g2:'#66512a',trees:['#c2601f','#d99a2e','#97391a','#656f2c'],wx:{n:320,c:'#ff9a3d',s:.6,fall:2.1,sway:3.2,kind:1}}
+  };
+  var U={uSnow:{value:SEA[season].snow},uTree:{value:SEA[season].tree},uSnowC:{value:lin(SEA[season].snowC)},uRockA:{value:lin(SEA[season].rockA)},uRockB:{value:lin(SEA[season].rockB)},uGndA:{value:lin(SEA[season].g1)},uGndB:{value:lin(SEA[season].g2)},uMist:{value:C('#bfe3fb')}};
+  var NOISE=[
+    'float h31(vec3 p){p=fract(p*0.3183099+vec3(0.1,0.2,0.3));p*=17.0;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}',
+    'float vn3(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.0-2.0*f);',
+    ' return mix(mix(mix(h31(i),h31(i+vec3(1,0,0)),f.x),mix(h31(i+vec3(0,1,0)),h31(i+vec3(1,1,0)),f.x),f.y),',
+    '            mix(mix(h31(i+vec3(0,0,1)),h31(i+vec3(1,0,1)),f.x),mix(h31(i+vec3(0,1,1)),h31(i+vec3(1,1,1)),f.x),f.y),f.z);}',
+    'float fb(vec3 p){return vn3(p)*0.55+vn3(p*2.03)*0.3+vn3(p*4.1)*0.15;}'
+  ].join('\n');
+  var tm=new THREE.MeshStandardMaterial({roughness:.94,metalness:0});
+  tm.extensions={derivatives:true};
+  tm.onBeforeCompile=function(s){
+    for(var key in U)s.uniforms[key]=U[key];
+    s.vertexShader='varying vec3 vWP;\nvarying vec3 vWN;\n'+s.vertexShader.replace('#include <worldpos_vertex>','#include <worldpos_vertex>\nvWP=(modelMatrix*vec4(transformed,1.0)).xyz;\nvWN=normalize(mat3(modelMatrix)*objectNormal);');
+    s.fragmentShader=[
+      'varying vec3 vWP;','varying vec3 vWN;',
+      'uniform float uSnow,uTree;','uniform vec3 uSnowC,uRockA,uRockB,uGndA,uGndB,uMist;',
+      NOISE,
+      'vec3 bumpN(vec3 p,vec3 n,float h){vec3 dx=dFdx(p),dy=dFdy(p);float hx=dFdx(h),hy=dFdy(h);vec3 r1=cross(dy,n),r2=cross(n,dx);float det=dot(dx,r1);vec3 g=sign(det)*(hx*r1+hy*r2);return normalize(abs(det)*n-g);}',
+      ''
+    ].join('\n')+s.fragmentShader
+      .replace('#include <color_fragment>',[
+        '#include <color_fragment>',
+        'float n1=fb(vWP*0.085),n2=fb(vWP*0.43),n3=vn3(vWP*2.1);',
+        'float streak=vn3(vec3(vWP.x*0.9,vWP.y*0.16,vWP.z*0.9));',
+        'float slope=vWN.y+(n2-0.5)*0.36;',
+        'float line=uSnow+(n1-0.5)*22.0;',
+        'float strata=sin(vWP.y*1.25+n1*10.0+n2*2.5)*0.5+0.5;',
+        'vec3 col=mix(uRockA,uRockB,clamp(strata*0.55+(n3-0.5)*0.7+(n2-0.5)*0.9+0.2,0.0,1.0));',
+        'float veg=(1.0-smoothstep(uTree-5.0,uTree+3.0,vWP.y+(n1-0.5)*15.0))*smoothstep(0.5,0.76,slope);',
+        'col=mix(col,mix(uGndA,uGndB,smoothstep(0.35,0.66,n2))*(0.82+0.36*n3),veg);',
+        'float snow=smoothstep(line-3.0,line+6.0,vWP.y)*smoothstep(0.46,0.66,slope+clamp((vWP.y-line)*0.004,0.0,0.13));',
+        'snow=max(snow,smoothstep(line-7.0,line+12.0,vWP.y)*smoothstep(0.55,0.72,streak)*smoothstep(0.2,0.45,slope)*0.92);',
+        'col=mix(col,uSnowC*(0.93+0.1*n3),snow);',
+        'diffuseColor.rgb=col;',
+        'float gBump=(n2*1.25+n3*0.24+vn3(vWP*6.0)*0.06)*mix(1.0,0.44,snow);'
+      ].join('\n'))
+      .replace('#include <normal_fragment_maps>','#include <normal_fragment_maps>\nnormal=bumpN(-vViewPosition,normal,gBump);')
+      .replace('#include <fog_fragment>','#include <fog_fragment>\ngl_FragColor.rgb=mix(gl_FragColor.rgb,uMist,(1.0-smoothstep(-5.0,13.0,vWP.y+(fb(vWP*0.06)-0.5)*9.0))*0.82);');
+  };
+  var terrain=new THREE.Mesh(geo,tm);terrain.castShadow=true;terrain.receiveShadow=true;scene.add(terrain);
+
+  /* far ranges */
+  var farG=new THREE.PlaneGeometry(1100,1100,120,120);farG.rotateX(-Math.PI/2);
+  (function(){var p=farG.attributes.position,v,x,z,r,front;for(v=0;v<p.count;v++){x=p.getX(v);z=p.getZ(v);r=Math.sqrt(x*x+z*z);front=Math.max(0,z/(r||1));p.setY(v,-6.6+ss(135,235,r)*Math.pow(mf(x*.011+5,z*.011+9),1.5)*92*(1-.55*front*front))}})();
+  farG.computeVertexNormals();
+  var far=new THREE.Mesh(farG,tm);scene.add(far);
+
+  /* trail */
+  var NS=600,tp=[],len=[0];
+  for(i=0;i<=NS;i++){var xz=trailXZ(i/NS);tp.push(V(xz[0],(i?terrH(xz[0],xz[1]):SUM.y)+.4,xz[1]))}
+  for(i=1;i<=NS;i++)len.push(len[i-1]+tp[i].distanceTo(tp[i-1]));
+  function trailAt(t,out){var u=clamp(t,0,1)*NS,a=Math.min(NS-1,Math.floor(u));return out.copy(tp[a]).lerp(tp[a+1],u-a)}
+  var curve=new THREE.CatmullRomCurve3(tp.filter(function(_,n){return n%3===0})),SEG=700,RS=5;
+  var trailAll=new THREE.Mesh(new THREE.TubeGeometry(curve,SEG,.07,RS),new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.5}));
+  var trailGeo=new THREE.TubeGeometry(curve,SEG,.13,RS),trailMat=new THREE.MeshBasicMaterial({color:0xff9a5a});
+  scene.add(trailAll);scene.add(new THREE.Mesh(trailGeo,trailMat));
+
+  /* pines */
+  function merge(list){var ps=[],ns=[];list.forEach(function(g){var n=g.index?g.toNonIndexed():g,a=n.attributes.position.array,b=n.attributes.normal.array;for(var m=0;m<a.length;m++){ps.push(a[m]);ns.push(b[m])}});var o=new THREE.BufferGeometry();o.setAttribute('position',new THREE.Float32BufferAttribute(ps,3));o.setAttribute('normal',new THREE.Float32BufferAttribute(ns,3));return o}
+  var c1=new THREE.ConeGeometry(.72,1.6,6);c1.translate(0,1.25,0);var c2=new THREE.ConeGeometry(.52,1.4,6);c2.translate(0,2.15,0);var trunk=new THREE.CylinderGeometry(.11,.15,.7,5);trunk.translate(0,.3,0);
+  var rt=rng(512),spots=[],dm=new THREE.Object3D(),want=small?1500:3800;
+  for(i=0;i<40000&&spots.length<want;i++){
+    var tx=(rt()-.5)*190,tz=(rt()-.5)*190;if(tx*tx+tz*tz<230)continue;
+    if(vn(tx*.075+9,tz*.075+2)<.5)continue;
+    var ty=terrH(tx,tz);if(ty>26||ty<-3)continue;
+    var gx=(terrH(tx+.6,tz)-terrH(tx-.6,tz))/1.2,gz=(terrH(tx,tz+.6)-terrH(tx,tz-.6))/1.2;if(1/Math.sqrt(1+gx*gx+gz*gz)<.66)continue;
+    var bad=false;for(k=1;k<camp.length;k++)if((tx-camp[k].x)*(tx-camp[k].x)+(tz-camp[k].z)*(tz-camp[k].z)<9){bad=true;break}
+    if(!bad)for(k=0;k<=NS;k+=4)if((tx-tp[k].x)*(tx-tp[k].x)+(tz-tp[k].z)*(tz-tp[k].z)<1.8){bad=true;break}
+    if(!bad)spots.push({x:tx,y:ty-.1,z:tz,s:.34+rt()*.36,c:rt(),r:rt()*6.3});
+  }
+  var trees=new THREE.InstancedMesh(merge([c1,c2,trunk]),new THREE.MeshStandardMaterial({roughness:1,metalness:0}),spots.length);
+  trees.castShadow=true;trees.frustumCulled=false;
+  function paintTrees(name){
+    var P=SEA[name],cols=P.trees.map(lin);
+    spots.forEach(function(s,n){var sc=s.y>P.tree-1+(s.c-.5)*6?.0001:s.s;dm.position.set(s.x,s.y,s.z);dm.rotation.set(0,s.r,0);dm.scale.set(sc,sc,sc);dm.updateMatrix();trees.setMatrixAt(n,dm.matrix);trees.setColorAt(n,cols[Math.floor(s.c*cols.length)])});
+    trees.instanceMatrix.needsUpdate=true;trees.instanceColor.needsUpdate=true;
+  }
+  paintTrees(season);scene.add(trees);
+
+  /* camps */
+  function glowTex(){var c=D.createElement('canvas');c.width=c.height=128;var x=c.getContext('2d'),g=x.createRadialGradient(64,64,0,64,64,64);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.25,'rgba(255,255,255,.5)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,128,128);return new THREE.CanvasTexture(c)}
+  var GT=glowTex();
+  function sprite(color,add){return new THREE.Sprite(new THREE.SpriteMaterial({map:GT,color:color,transparent:true,depthWrite:false,blending:add?THREE.AdditiveBlending:THREE.NormalBlending,fog:false}))}
+  var tentG=new THREE.CylinderGeometry(1,1,2.3,3);tentG.rotateX(-Math.PI/2);tentG.translate(0,.5,0);
+  var tentM=[std('#e8692a',{emissive:lin('#ff6a1f'),emissiveIntensity:0}),std('#d9a12f',{emissive:lin('#ffa51f'),emissiveIntensity:0})];
+  function tent(x,z,rot,s,m){var t=new THREE.Mesh(tentG,tentM[m]);t.castShadow=true;t.position.set(x,terrH(x,z),z);t.rotation.y=rot;t.scale.setScalar(s);scene.add(t)}
+  for(k=1;k<camp.length;k++){var cp=camp[k],yaw=Math.atan2(cp.x,cp.z),sx=Math.cos(yaw),sz=-Math.sin(yaw);
+    tent(cp.x+sx*1.3,cp.z+sz*1.3,yaw-.4,.55,0);tent(cp.x-sx*1.4,cp.z-sz*1.4,yaw+.5,.45,1);
+    if(k===camp.length-1){tent(cp.x+sx*2.7,cp.z+sz*2.7,yaw-.9,.55,1);tent(cp.x-sx*2.8,cp.z-sz*2.8,yaw+.9,.42,0)}}
+  var pole=new THREE.Mesh(new THREE.CylinderGeometry(.05,.05,2.8,6),std('#e9e4d6'));pole.position.set(SUM.x,SUM.y+1.3,SUM.z);scene.add(pole);
+  var flagG=new THREE.PlaneGeometry(1.7,1,14,6);flagG.translate(.85,0,0);
+  var flagBase=Float32Array.from(flagG.attributes.position.array);
+  var flag=new THREE.Mesh(flagG,new THREE.MeshBasicMaterial({color:0xff9a5a,side:THREE.DoubleSide}));flag.position.set(SUM.x,SUM.y+2.2,SUM.z);scene.add(flag);
+  var pflags=[],pfG=new THREE.PlaneGeometry(.3,.27);pfG.translate(0,-.15,0);
+  var pfM=[0x3f7fe0,0xf4f4f0,0xe0483f,0x3fa35a,0xf2c230].map(function(h){return new THREE.MeshBasicMaterial({color:h,side:THREE.DoubleSide})});
+  function prayer(a,b,n,sag){
+    var pts=[],m;for(m=0;m<=n;m++){var u=m/n,v=a.clone().lerp(b,u);v.y-=Math.sin(u*Math.PI)*sag;pts.push(v)}
+    scene.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts),new THREE.LineBasicMaterial({color:0xe9e4d6,transparent:true,opacity:.6})));
+    var dir=b.clone().sub(a),ry=Math.atan2(dir.x,dir.z)+Math.PI/2;
+    for(m=1;m<n;m++){var fl=new THREE.Mesh(pfG,pfM[m%5]);fl.position.copy(pts[m]);fl.rotation.set(0,ry,0);scene.add(fl);pflags.push(fl)}
+  }
+  (function(){
+    var top=V(SUM.x,SUM.y+2.6,SUM.z);
+    [[-3.6,2.8],[3.8,1.8]].forEach(function(o){var x=SUM.x+o[0],z=SUM.z+o[1];prayer(top,V(x,terrH(x,z)+.2,z),16,.5)});
+    var b=camp[camp.length-1],yaw=Math.atan2(b.x,b.z),sx=Math.cos(yaw),sz=-Math.sin(yaw);
+    var A=V(b.x+sx*4.2,terrH(b.x+sx*4.2,b.z+sz*4.2)+2.5,b.z+sz*4.2),B=V(b.x-sx*4.2,terrH(b.x-sx*4.2,b.z-sz*4.2)+2.5,b.z-sz*4.2);
+    [A,B].forEach(function(v){var pl=new THREE.Mesh(new THREE.CylinderGeometry(.05,.06,2.7,5),std('#8a6a45'));pl.position.set(v.x,v.y-1.3,v.z);scene.add(pl)});
+    prayer(A,B,24,.8);
+  })();
+  var fire=(function(){
+    var b=camp[camp.length-1],yaw=Math.atan2(b.x,b.z),x=b.x+Math.sin(yaw)*1.6,z=b.z+Math.cos(yaw)*1.6,g=new THREE.Group();g.position.set(x,terrH(x,z),z);
+    var f1=new THREE.Mesh(new THREE.ConeGeometry(.32,.9,6),new THREE.MeshBasicMaterial({color:0xff7a22})),f2=new THREE.Mesh(new THREE.ConeGeometry(.18,.55,6),new THREE.MeshBasicMaterial({color:0xffd75a}));
+    f1.position.y=.45;f2.position.set(.06,.33,.06);g.add(f1);g.add(f2);
+    var glow=sprite(0xff8a30,true);glow.position.y=.6;g.add(glow);
+    var light=new THREE.PointLight(0xff8a30,1,18,1.6);light.position.y=1.1;g.add(light);
+    var smoke=[],m;for(m=0;m<9;m++){var s=sprite(0xc9ccd6,false);s.material.opacity=0;g.add(s);smoke.push(s)}
+    scene.add(g);return{f1:f1,f2:f2,glow:glow,light:light,smoke:smoke};
+  })();
+
+  /* the climber */
+  var hiker=(function(){
+    var g=new THREE.Group(),body=new THREE.Group();g.add(body);
+    var boot=std('#1f2430'),jacket=std('#ff5a36'),pack=std('#2f5d73'),skin=std('#d79a6c'),hat=std('#ffd04a');
+    function bx(w,h,d,m,x,y,z,par){var o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);o.position.set(x,y,z);o.castShadow=true;(par||body).add(o);return o}
+    var legs=[-.14,.14].map(function(x){var l=new THREE.Group();l.position.set(x,.62,0);bx(.19,.62,.2,boot,0,-.3,0,l);body.add(l);return l});
+    bx(.52,.66,.34,jacket,0,.96,0);bx(.42,.52,.24,pack,0,1,-.28);
+    var arms=[-.34,.34].map(function(x){var a=new THREE.Group();a.position.set(x,1.22,0);bx(.14,.56,.16,jacket,0,-.26,0,a);body.add(a);return a});
+    var head=new THREE.Mesh(new THREE.SphereGeometry(.21,12,10),skin);head.position.y=1.5;body.add(head);
+    var cap=new THREE.Mesh(new THREE.SphereGeometry(.23,12,8,0,Math.PI*2,0,Math.PI/2),hat);cap.position.y=1.53;body.add(cap);
+    var halo=sprite(0xffb070,true);halo.position.set(0,.9,0);halo.scale.set(3.4,3.4,1);halo.material.depthTest=false;g.add(halo);
+    g.scale.setScalar(.72);scene.add(g);
+    return{g:g,body:body,legs:legs,arms:arms,halo:halo,phase:0};
+  })();
+
+  /* sky, stars, lights */
+  var skyU={top:{value:C('#1c63c4')},hor:{value:C('#bfe3fb')},sunC:{value:C('#fff4d0')},sunD:{value:V(.2,.14,-.97).normalize()},uT:{value:0},uW:{value:C('#ffffff')}};
+  var sky=new THREE.Mesh(new THREE.SphereGeometry(1000,48,28),new THREE.ShaderMaterial({uniforms:skyU,side:THREE.BackSide,depthWrite:false,fog:false,
+    vertexShader:'varying vec3 vD;void main(){vD=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}',
+    fragmentShader:'uniform vec3 top,hor,sunC,sunD,uW;uniform float uT;varying vec3 vD;\n'+NOISE+'\nvoid main(){vec3 d=normalize(vD);float h=clamp(d.y*1.7+0.04,0.0,1.0);vec3 c=mix(hor,top,pow(h,0.68));float s=max(dot(d,sunD),0.0);vec2 p=d.xz/(d.y+0.16);float cl=fb(vec3(p.x*1.3+uT*0.008,p.y*3.2,0.5));cl=smoothstep(0.52,0.82,cl)*smoothstep(0.0,0.1,d.y)*(1.0-smoothstep(0.35,0.7,d.y));c=mix(c,uW+sunC*pow(s,6.0)*0.25,cl*0.62);c=mix(c,sunC,smoothstep(0.99935,0.99964,s));c+=sunC*(pow(s,380.0)*0.55+pow(s,12.0)*0.22);gl_FragColor=vec4(c,1.0);}'}));
+  sky.renderOrder=-10;scene.add(sky);
+  var stars=(function(){var r=rng(3),a=[],m;for(m=0;m<1100;m++){var th=r()*6.283,ph=Math.acos(r()*.96);a.push(Math.sin(ph)*Math.cos(th)*900,Math.cos(ph)*900,Math.sin(ph)*Math.sin(th)*900)}
+    var g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(a,3));
+    var p=new THREE.Points(g,new THREE.PointsMaterial({color:0xffffff,size:1.6,sizeAttenuation:false,transparent:true,opacity:0,depthWrite:false,fog:false}));scene.add(p);return p})();
+  var sun=new THREE.DirectionalLight(0xffffff,1.2);sun.castShadow=true;sun.shadow.mapSize.set(small?1024:2048,small?1024:2048);
+  var sc0=sun.shadow.camera;sc0.left=-90;sc0.right=90;sc0.top=90;sc0.bottom=-90;sc0.near=20;sc0.far=420;sun.shadow.bias=-.0007;sun.shadow.normalBias=.8;
+  sun.target.position.set(0,16,14);scene.add(sun);scene.add(sun.target);
+  var hemi=new THREE.HemisphereLight(0xbcd9ff,0x5d5652,.45);scene.add(hemi);
+
+  /* sea of clouds */
+  var cT={value:0},cCol={value:C('#ffffff')},cA={value:.8};
+  [[1.6,.2],[4.4,4.7],[7.4,9.1]].forEach(function(L,n){
+    var m=new THREE.ShaderMaterial({uniforms:{uT:cT,uCol:cCol,uA:cA,uO:{value:L[1]}},transparent:true,depthWrite:false,side:THREE.DoubleSide,
+      vertexShader:'varying vec3 vP;void main(){vec4 w=modelMatrix*vec4(position,1.0);vP=w.xyz;gl_Position=projectionMatrix*viewMatrix*w;}',
+      fragmentShader:NOISE+'\nuniform float uT,uA,uO;uniform vec3 uCol;varying vec3 vP;void main(){vec3 q=vec3(vP.x*0.026+uT*0.022,uO,vP.z*0.026+uT*0.009);float n=fb(q)*0.68+vn3(q*3.9)*0.32;float a=smoothstep(0.44,0.76,n)*uA*'+(n===2?'0.55':'0.85')+';a*=1.0-smoothstep(260.0,500.0,length(vP.xz));a*=smoothstep(8.0,46.0,distance(vP,cameraPosition));gl_FragColor=vec4(uCol*(0.9+0.16*n),a);}'});
+    var pl=new THREE.Mesh(new THREE.PlaneGeometry(1000,1000,1,1),m);pl.rotation.x=-Math.PI/2;pl.position.y=L[0];pl.renderOrder=2+n;scene.add(pl);
+  });
+  var puffs=(function(){
+    var c=D.createElement('canvas');c.width=c.height=256;var x=c.getContext('2d'),r=rng(88),m;
+    for(m=0;m<40;m++){var cx=58+r()*140,cy=108+r()*40,rr=18+r()*44,g=x.createRadialGradient(cx,cy,0,cx,cy,rr);g.addColorStop(0,'rgba(255,255,255,.3)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,256,256)}
+    var t=new THREE.CanvasTexture(c),list=[];
+    for(m=0;m<34;m++){var s=new THREE.Sprite(new THREE.SpriteMaterial({map:t,transparent:true,depthWrite:false,opacity:.5}));
+      var o={s:s,a:r()*6.283,rad:46+r()*60,y:9+r()*16+(m%7===0?24:0),sp:(.006+r()*.01)*(m%2?1:.7),w:22+r()*30,o:.3+r()*.4};
+      s.scale.set(o.w,o.w*.52,1);s.renderOrder=6;scene.add(s);list.push(o)}
+    return list;
+  })();
+
+  /* birds */
+  var birds=(function(){
+    var wg=new THREE.BufferGeometry();wg.setAttribute('position',new THREE.Float32BufferAttribute([0,0,.16, 0,0,-.13, .7,.03,-.06],3));
+    var m=new THREE.MeshBasicMaterial({color:0x141b2b,side:THREE.DoubleSide}),list=[],r=rng(5),n;
+    for(n=0;n<9;n++){var g=new THREE.Group(),l=new THREE.Mesh(wg,m),rr=new THREE.Mesh(wg,m);rr.scale.x=-1;g.add(l);g.add(rr);scene.add(g);list.push({g:g,l:l,r:rr,rad:11+r()*18,y:-13+r()*11,a:r()*1.8,sp:.1+r()*.06,ph:r()*6})}
+    return list;
+  })();
+
+  /* weather */
+  function wxTex(kind){var c=D.createElement('canvas');c.width=c.height=64;var x=c.getContext('2d');x.translate(32,32);x.fillStyle='#fff';
+    if(kind===1){x.rotate(.7);x.beginPath();x.ellipse(0,0,27,13,0,0,6.283);x.fill()}
+    else{var g=x.createRadialGradient(0,0,0,0,0,30);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(kind===2?.25:.5,'rgba(255,255,255,.8)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.beginPath();x.arc(0,0,30,0,6.283);x.fill()}
+    return new THREE.CanvasTexture(c)}
+  var WXT=[wxTex(0),wxTex(1),wxTex(2)],NW=900,wp=new Float32Array(NW*3),ws=new Float32Array(NW),rw=rng(9);
+  for(i=0;i<NW;i++){wp[i*3]=(rw()-.5)*60;wp[i*3+1]=(rw()-.5)*40;wp[i*3+2]=(rw()-.5)*60;ws[i]=.5+rw()}
+  var wg2=new THREE.BufferGeometry();wg2.setAttribute('position',new THREE.BufferAttribute(wp,3));
+  var wm=new THREE.PointsMaterial({transparent:true,depthWrite:false,sizeAttenuation:true});
+  var wx=new THREE.Points(wg2,wm);wx.frustumCulled=false;wx.renderOrder=7;scene.add(wx);
+  function setWx(name){var o=SEA[name].wx;wm.map=WXT[o.kind];wm.color.set(o.c);wm.size=o.s;wm.blending=o.kind===2?THREE.AdditiveBlending:THREE.NormalBlending;wg2.setDrawRange(0,o.n);wm.needsUpdate=true}
+  setWx(season);
+
+  /* time of day along the descent: one row per stop */
+  var SKY=[
+    ['#1a5fc0','#bfe3fb','#fff2cc',[.2,.15,-.97], [-.66,.46,.58],'#ffe9c4',1.25,'#b4d4ff','#54505a',.42,0],
+    ['#2170ce','#c9e5fa','#fff7df',[.26,.22,-.94],[-.52,.6,.6],  '#fff0da',1.02,'#c0daff','#58545a',.44,0],
+    ['#2a78d2','#d2eaf8','#fffbe8',[.1,.34,-.93], [-.25,.75,.6], '#fff7ea',.94, '#c8e0ff','#5c5856',.46,0],
+    ['#2d73c6','#dbedf5','#fffef4',[-.1,.42,-.9], [.15,.8,.58],  '#fffdf6',.9,'#cae1fb','#5e5a54',.46,0],
+    ['#3275bf','#e8ede6','#fff3d6',[-.28,.3,-.91],[.45,.68,.56], '#ffefd2',1.0,'#c6daf2','#625a50',.45,0],
+    ['#376ab2','#f3dfc0','#ffe7b4',[.9,.2,-.38],[.66,.54,.52], '#ffd79c',1.14,'#bccdf0','#665444',.43,0],
+    ['#3b519c','#ffc188','#ffd089',[.94,.13,-.3],[.8,.34,.5],  '#ffb166',1.36,'#aab4e4','#68483e',.4,0],
+    ['#2e2e6c','#ff8767','#ffa86c',[.96,.07,-.26],[.86,.2,.47],  '#ff8559',1.22,'#8d86c6','#4d3342',.42,.08],
+    ['#121a44','#7f5a8c','#ffb59e',[.92,.09,-.38],[.55,.4,.62], '#b394c4',.78, '#57619c','#2a2234',.52,.45],
+    ['#030714','#1a2a50','#e8efff',[.72,.24,-.65],[-.42,.66,.62],'#9db6f5',.86, '#46619c','#1c2130',.78,1]
+  ].map(function(k){return{top:C(k[0]),hor:C(k[1]),sunC:C(k[2]),disc:V(k[3][0],k[3][1],k[3][2]).normalize(),dir:V(k[4][0],k[4][1],k[4][2]).normalize(),li:lin(k[5]),I:k[6],hs:lin(k[7]),hg:lin(k[8]),H:k[9],stars:k[10]}});
+  var lastDir=V(0,0,0),white=C('#ffffff'),night=0;
+  function setSky(c){
+    var a=Math.min(SKY.length-2,Math.floor(c)),f=c-a,A=SKY[a],B=SKY[a+1];
+    skyU.top.value.copy(A.top).lerp(B.top,f);skyU.hor.value.copy(A.hor).lerp(B.hor,f);skyU.sunC.value.copy(A.sunC).lerp(B.sunC,f);skyU.sunD.value.copy(A.disc).lerp(B.disc,f).normalize();
+    scene.fog.color.copy(skyU.hor.value).lerp(skyU.top.value,.2);U.uMist.value.copy(scene.fog.color);
+    var dir=A.dir.clone().lerp(B.dir,f).normalize();sun.position.copy(dir).multiplyScalar(190).add(sun.target.position);
+    var moved=dir.distanceTo(lastDir);if(moved>.14||(moved>.02&&Math.abs(c-Math.round(c))<.02)){lastDir.copy(dir);R.shadowMap.needsUpdate=true}
+    sun.color.copy(A.li).lerp(B.li,f);sun.intensity=lerp(A.I,B.I,f);
+    hemi.color.copy(A.hs).lerp(B.hs,f);hemi.groundColor.copy(A.hg).lerp(B.hg,f);hemi.intensity=lerp(A.H,B.H,f);
+    night=lerp(A.stars,B.stars,f);stars.material.opacity=night;
+    cCol.value.copy(skyU.hor.value).lerp(white,.5-night*.34);skyU.uW.value.copy(cCol.value);
+  }
+
+  /* camera stops: a little below the summit's line of sight, looking back up the mountain */
+  var ang=[0,.34,-.5,-.82,-1.02,-1.18,-1.3,-1.12,-1.25,-.62],dist=[0,29,30,32,34,36,38,38,40,32],up=[0,7,6.5,6.5,6.5,7,7,7.5,8,5.5];
+  var POSE=[{p:V(30,SUM.y*.7,158),l:V(SUM.x,SUM.y*.52,0)}];
+  function clear(from,to){for(var s=.1;s<.9;s+=.05){var x=lerp(to.x,from.x,s),z=lerp(to.z,from.z,s);if(terrH(x,z)>lerp(to.y+1.4,from.y,s)-.5)return false}return true}
+  /* pick the flattest view of each camp that no ridge blocks, so sky and distance stay in frame */
+  var SWING=[0,-.2,.2,-.4,.4,-.6,.6,.85,1.1];
+  /* the lower stops look up from just below the camp, so the summit and the sky stay in frame */
+  var UPV={6:{D:33,U:11,pitch:-1,fov:48,sw:-.18},7:{D:31,U:9,pitch:1,fov:49,sw:.16},8:{D:29,U:8,pitch:2,fov:50,sw:-.16},9:{D:27,U:6,pitch:5,fov:52,sw:.08}};
+  for(k=1;k<camp.length;k++){
+    var cm=camp[k],best=null,lift,n,o=UPV[k];
+    if(o){
+      var yu=Math.atan2(cm.x,cm.z)+o.sw,ux=cm.x+Math.sin(yu)*o.D,uz=cm.z+Math.cos(yu)*o.D,up2=V(ux,Math.max(cm.y+o.U,terrH(ux,uz)+4),uz),tr=0;
+      while(!clear(up2,cm)&&tr++<10)up2.y+=1.5;
+      var ex=SUM.x-ux,ez=SUM.z-uz,el=Math.sqrt(ex*ex+ez*ez)||1,rise2=up2.y-(cm.y+o.U);
+      POSE.push({p:up2,l:V(ux+ex/el*40,up2.y+40*Math.tan((o.pitch-rise2*1.6)*Math.PI/180),uz+ez/el*40),fov:o.fov});
+      continue;
+    }
+    for(lift=0;lift<=26&&!best;lift+=3.5){
+      for(n=0;n<SWING.length;n++){
+        var yw=Math.atan2(cm.x,cm.z)+ang[k]+SWING[n],px=cm.x+Math.sin(yw)*dist[k],pz=cm.z+Math.cos(yw)*dist[k],pv=V(px,Math.max(cm.y+up[k]+lift,terrH(px,pz)+4),pz);
+        if(pv.y<cm.y+up[k]+lift+6&&clear(pv,cm)){best=pv;break}
+      }
+    }
+    if(!best){var yf=Math.atan2(cm.x,cm.z);best=V(cm.x+Math.sin(yf)*dist[k],cm.y+28,cm.z+Math.cos(yf)*dist[k])}
+    var rise=Math.max(1.2,3.6-Math.max(0,best.y-cm.y-up[k])*.2);
+    POSE.push({p:best,l:V(lerp(cm.x,SUM.x,.04),cm.y+rise,lerp(cm.z,SUM.z,.04))});
+  }
+
+  var peaksBox=$('#peaks'),peaks=camp.map(function(_,n){
+    var e=D.createElement('button');e.type='button';e.className='peak';e.tabIndex=-1;
+    var b=D.createElement('b');b.textContent=NAME[n];var s=D.createElement('span');s.textContent=ALT[n].toLocaleString('en-US')+' m';
+    e.appendChild(b);e.appendChild(s);e.addEventListener('click',function(){goTo(n)});peaksBox.appendChild(e);return e});
+
+  var size={w:1,h:1,wide:true},mx=0,my=0,smx=0,smy=0,drag=0,dragS=0,intro=reduce?1:0,prevT=-1,target=null,fade=1,from=null,cur=season;
+  var cp=V(0,0,0),look=V(0,0,0),proj=V(0,0,0),tv=V(0,0,0),tv2=V(0,0,0),smoothY=null;
+  W.addEventListener('pointermove',function(e){if(e.pointerType==='mouse'){mx=e.clientX/size.w*2-1;my=e.clientY/size.h*2-1}},{passive:true});
+
+  var quality=1;
+  function resize(){
+    var w=cv.clientWidth||W.innerWidth,h=cv.clientHeight||W.innerHeight;size.w=w;size.h=h;
+    R.setPixelRatio(Math.min(W.devicePixelRatio||1,w<760?1.25:1.4)*quality);R.setSize(w,h,false);
+    cam.aspect=w/h;size.wide=!(W.matchMedia&&W.matchMedia('(max-width:759px) and (pointer:coarse),(max-width:559px)').matches);cam.fov=w/h<.75?60:w/h<1.2?50:40;cam.updateProjectionMatrix();
+  }
+  var LERPC=['snowC','rockA','rockB','g1','g2'],UK=['uSnowC','uRockA','uRockB','uGndA','uGndB'];
+  function setSeason(name){
+    if(name===cur)return;cur=name;
+    from={snow:U.uSnow.value,tree:U.uTree.value,c:UK.map(function(key){return U[key].value.clone()})};
+    target={snow:SEA[name].snow,tree:SEA[name].tree,c:LERPC.map(function(key){return lin(SEA[name][key])})};fade=0;
+    paintTrees(name);setWx(name);R.shadowMap.needsUpdate=true;
+  }
+
+  function render(c,dt,T,tucked){
+    var a=Math.min(POSE.length-2,Math.floor(c)),f=c-a,e=f,arc=Math.sin(Math.PI*e);
+    smx+=(mx-smx)*Math.min(1,dt*2.5);smy+=(my-smy)*Math.min(1,dt*2.5);dragS+=(drag-dragS)*Math.min(1,dt*6);
+    setSky(c);
+    if(fade<1){fade=Math.min(1,fade+dt/1.4);U.uSnow.value=lerp(from.snow,target.snow,fade);U.uTree.value=lerp(from.tree,target.tree,fade);for(var q2=0;q2<UK.length;q2++)U[UK[q2]].value.copy(from.c[q2]).lerp(target.c[q2],fade)}
+
+    cp.copy(POSE[a].p).lerp(POSE[a+1].p,e);look.copy(POSE[a].l).lerp(POSE[a+1].l,e);
+    var rl=Math.sqrt(cp.x*cp.x+cp.z*cp.z)||1,out=arc*(a===0?0:10);cp.x+=cp.x/rl*out;cp.z+=cp.z/rl*out;cp.y+=arc*(a===0?4:6);
+    var sway=(reduce?0:Math.sin(T*.09)*.035)+smx*.045+(tucked?dragS:0),cs=Math.cos(sway),sn=Math.sin(sway),dx=cp.x-look.x,dz=cp.z-look.z;
+    cp.x=look.x+dx*cs+dz*sn;cp.z=look.z-dx*sn+dz*cs;cp.y-=smy*1.4;
+    if(intro<1){intro=Math.min(1,intro+dt/4.2);var ie=1-Math.pow(1-intro,3);cp.x+=(1-ie)*70;cp.y+=(1-ie)*34;cp.z+=(1-ie)*60}
+    var floor=terrH(cp.x,cp.z)+4;smoothY=smoothY===null?floor:smoothY+(floor-smoothY)*Math.min(1,dt*3);cp.y=Math.max(cp.y,smoothY,floor-2.5);
+    cam.position.copy(cp);cam.lookAt(look);
+    var asp=size.w/size.h;cam.fov=lerp(POSE[a].fov||40,POSE[a+1].fov||40,f)+(asp<.75?18:asp<1.2?9:0);
+    var cardR=clamp(W.innerWidth*.02,12,28)+(W.innerWidth<760?Math.min(432,W.innerWidth*.66):432),k1=Math.min(1,c);
+    var cx=size.wide?lerp(size.w*.7,tucked?size.w*.5:(cardR+size.w)/2,k1):size.w*.5,cy=size.wide?size.h*lerp(.5,lerp(.54,.47,ss(5,6,c)),k1):size.h*lerp(.46,tucked?.5:lerp(.27,.13,ss(5,6,c)-ss(8,9,c)*.6),k1);
+    cam.setViewOffset(size.w,size.h,size.w/2-cx,size.h/2-cy,size.w,size.h);
+    cam.updateMatrixWorld();
+    sky.position.copy(cam.position);stars.position.copy(cam.position);skyU.uT.value=T;cT.value=T;
+
+    /* climber and trail */
+    var seg=Math.min(TT.length-2,Math.floor(c)),t=lerp(TT[seg],TT[seg+1],c-seg);
+    var spd=prevT<0?0:Math.abs(t-prevT)/Math.max(dt,.001);prevT=t;var walk=spd>.002;
+    hiker.phase+=dt*(walk?11:0);
+    trailAt(t,tv);trailAt(Math.min(1,t+.008),tv2);
+    hiker.g.position.set(tv.x,tv.y-.35,tv.z);
+    hiker.g.rotation.y=walk&&tv2.distanceTo(tv)>.01?Math.atan2(tv2.x-tv.x,tv2.z-tv.z):Math.atan2(cam.position.x-tv.x,cam.position.z-tv.z);
+    var sw=walk?Math.sin(hiker.phase)*.6:0;
+    hiker.legs[0].rotation.x=sw;hiker.legs[1].rotation.x=-sw;hiker.arms[0].rotation.x=-sw*.8;
+    hiker.arms[1].rotation.x=walk?sw*.8:0;hiker.arms[1].rotation.z=walk?0:2.3+Math.sin(T*4)*.3;
+    hiker.body.position.y=walk?Math.abs(Math.cos(hiker.phase))*.08:Math.sin(T*2)*.02;
+    hiker.halo.material.opacity=.3+night*.3+Math.sin(T*3)*.08;
+    var u=clamp(t,0,1)*NS,ia=Math.min(NS-1,Math.floor(u)),al=lerp(len[ia],len[ia+1],u-ia)/len[NS];
+    trailGeo.setDrawRange(0,Math.floor(al*SEG)*RS*6);
+    var dusk=ss(6.2,9,c),m;
+    for(m=0;m<2;m++)tentM[m].emissiveIntensity=dusk*.6;
+
+    /* wind */
+    var fa=flagG.attributes.position;for(var v=0;v<fa.count;v++){var x0=flagBase[v*3];fa.setZ(v,Math.sin(x0*3.6-T*6)*.17*x0);fa.setY(v,flagBase[v*3+1]+Math.sin(x0*2.8-T*4.4)*.05*x0)}
+    fa.needsUpdate=true;flag.rotation.y=Math.sin(T*.6)*.25-.2;
+    for(m=0;m<pflags.length;m++)pflags[m].rotation.x=Math.sin(T*3.4+m*.7)*.35+.12;
+    for(m=0;m<birds.length;m++){var bd=birds[m],an=bd.a+T*bd.sp;bd.g.position.set(SUM.x+Math.cos(an)*bd.rad,SUM.y+bd.y+Math.sin(T*.7+bd.ph),SUM.z+Math.sin(an)*bd.rad);bd.g.rotation.y=-an;var fp=Math.sin(T*7+bd.ph)*.55;bd.l.rotation.z=fp;bd.r.rotation.z=-fp;bd.g.visible=night<.3}
+    for(m=0;m<puffs.length;m++){var cl=puffs[m],aa=cl.a+T*cl.sp;cl.s.position.set(Math.sin(aa)*cl.rad,cl.y,Math.cos(aa)*cl.rad);cl.s.material.opacity=cl.o*ss(20,55,cl.s.position.distanceTo(cam.position))*(1-night*.55);cl.s.material.color.copy(cCol.value)}
+
+    var fk=1+Math.sin(T*17)*.12+Math.sin(T*7.3)*.1;fire.f1.scale.set(1,fk,1);fire.f2.scale.set(1,2-fk,1);fire.f1.rotation.y=T*2;
+    fire.light.intensity=(.25+dusk*.95)*fk;var gs=(1.4+dusk*2.2)*fk;fire.glow.scale.set(gs,gs,1);fire.glow.material.opacity=.3+dusk*.35;
+    for(m=0;m<fire.smoke.length;m++){var age=(T*.16+m/9)%1,sm=fire.smoke[m];sm.position.set(Math.sin(age*5+m)*.4+age*1.5,1+age*5.5,age*.35);var sz=.5+age*2.2;sm.scale.set(sz,sz,1);sm.material.opacity=(1-age)*.2*Math.min(1,age*6)}
+
+    var wo=SEA[cur].wx,arr=wg2.attributes.position.array,wind=reduce?0:1,yc=cam.position.y-6,xc=(cam.position.x+look.x)/2,zc=(cam.position.z+look.z)/2;
+    for(m=0;m<wo.n;m++){var q3=m*3;
+      arr[q3+1]-=wo.fall*ws[m]*dt*wind;arr[q3]+=(Math.sin(T*.8+m)*wo.sway+1.2)*dt*wind;
+      if(arr[q3]-xc>30)arr[q3]-=60;else if(arr[q3]-xc<-30)arr[q3]+=60;
+      if(arr[q3+1]-yc<-20)arr[q3+1]+=40;else if(arr[q3+1]-yc>20)arr[q3+1]-=40;
+      if(arr[q3+2]-zc>30)arr[q3+2]-=60;else if(arr[q3+2]-zc<-30)arr[q3+2]+=60}
+    wg2.attributes.position.needsUpdate=true;
+    wm.opacity=wo.kind===2?.3+night*.6:.85;
+
+    R.render(scene,cam);
+
+    var here=Math.round(c),settled=Math.abs(c-here)<.2;
+    for(m=0;m<peaks.length;m++){
+      proj.copy(camp[m]);proj.y+=m?1.6:3.6;proj.project(cam);
+      var X=(proj.x+1)/2*size.w,Y=(1-proj.y)/2*size.h,minX=tucked||c<.4?40:cardR+50;
+      var show=proj.z<1&&X<size.w-60&&Y>120&&Y<size.h-110&&(size.wide?X>minX&&(c<.4?m>0&&m%2===1:Math.abs(m-c)<2.6):m===here&&settled&&Y<size.h*.44);
+      if(c<.4&&size.wide)show=show&&X>size.w*.56;
+      peaks[m].classList.toggle('on',show);peaks[m].classList.toggle('here',m===here&&settled);
+      if(show)peaks[m].style.transform='translate('+X.toFixed(1)+'px,'+Y.toFixed(1)+'px) translate(-50%,-100%)';
+    }
+  }
+  return{resize:resize,render:render,setSeason:setSeason,lighten:function(){if(quality>.56){quality*=.82;resize();return true}return false},orbit:function(d){drag=clamp(drag+d,-2.4,2.4)},resetOrbit:function(){drag=0}};
+}
+
+/* ================= page behaviour ================= */
+var cards=$$('.card');
+cards.forEach(function(c){[].filter.call(c.children,function(k){return !k.classList.contains('x')}).forEach(function(k,n){k.style.setProperty('--i',n)})});
+
+/* count the big numbers up when a card appears */
+function count(el){
+  if(reduce)return;var to=+el.getAttribute('data-n'),pre=el.getAttribute('data-pre')||'',suf=el.getAttribute('data-suf')||'',t0=null;
+  clearTimeout(el._end);el.textContent=pre+'0'+suf;
+  requestAnimationFrame(function f(t){if(!t0)t0=t;var k=Math.min(1,Math.max(0,(t-t0-250)/1100));el.textContent=pre+Math.round(to*(1-Math.pow(1-k,3)))+suf;if(k<1)requestAnimationFrame(f)});
+  el._end=setTimeout(function(){el.textContent=pre+to+suf},1800);
+}
+
+/* season */
+var sv=$('#hSeasonV');
+function label(s){return s.charAt(0).toUpperCase()+s.slice(1)}
+sv.textContent=label(season);
+$('#hSeason').addEventListener('click',function(){season=ORDER[(ORDER.indexOf(season)+1)%4];store('jade-season',season);sv.textContent=label(season);if(SC)SC.setSeason(season)});
+
+/* hide the card and look around */
+function tuck(v){D.body.classList.toggle('tucked',v);if(!v&&SC)SC.resetOrbit()}
+$$('.x').forEach(function(b){b.addEventListener('click',function(){stopTour();tuck(true)})});
+$('#back').addEventListener('click',function(){tuck(false)});
+var dragX=null;
+W.addEventListener('pointerdown',function(e){if(D.body.classList.contains('tucked')&&!(e.target.closest&&e.target.closest('a,button,summary')))dragX=e.clientX});
+W.addEventListener('pointermove',function(e){if(dragX!==null&&SC){SC.orbit(-(e.clientX-dragX)*.005);dragX=e.clientX}});
+W.addEventListener('pointerup',function(){dragX=null});
+W.addEventListener('pointercancel',function(){dragX=null});
+
+/* where are we */
+var tops=[];
 function docTop(e){return e.getBoundingClientRect().top+W.scrollY}
-function measure(){
-  M.W=W.innerWidth;M.H=W.innerHeight;
-  M.mids=stops.map(function(e){return docTop(e)+e.offsetHeight/2});
-  M.max=Math.max(1,root.scrollHeight-M.H);
-  if(A){var w=cv.clientWidth||M.W,h=cv.clientHeight||M.H;A.r.setSize(w,h,false);A.cam.aspect=w/h;A.baseFov=w/h<.8?70:54;A.cam.fov=A.baseFov;A.cam.updateProjectionMatrix()}
+function measure(){tops=stops.map(docTop);if(SC)SC.resize()}
+function progressAt(s){
+  var n=tops.length,i;if(s<=tops[0])return 0;if(s>=tops[n-1])return n-1;
+  for(i=0;i<n-1;i++)if(s<tops[i+1])return i+(s-tops[i])/(tops[i+1]-tops[i]);return n-1;
 }
-function beat(ys,c){var n=ys.length,i;if(!n||c<=ys[0])return 0;if(c>=ys[n-1])return n-1;for(i=0;i<n-1;i++)if(c<ys[i+1])return i+(c-ys[i])/(ys[i+1]-ys[i]);return n-1}
+function rawProgress(){return progressAt(W.scrollY)}
 
-/* ---------- the aisle ---------- */
-var THREE=W.THREE,A=null,KZ=.0115,LOOK=1/24;
-function initAisle(){
-  var r;try{r=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:false,powerPreference:'high-performance'})}catch(e){return null}
-  if(!r.getContext())return null;
-  r.setPixelRatio(Math.min(W.devicePixelRatio||1,1.5));r.outputEncoding=THREE.sRGBEncoding;
-  function lin(h){var q=new THREE.Color(h);q.convertSRGBToLinear();return q}
-  var bg=lin('#06080d'),sc=new THREE.Scene();sc.background=bg.clone();sc.fog=new THREE.Fog(bg.clone(),9,66);
-  var cam=new THREE.PerspectiveCamera(54,1,.1,160);cam.position.set(0,2.55,0);
-  var grp=new THREE.Group();sc.add(grp);
-  var BAY=2.8,NB=32,PER=8,LV=8,LH=1.45,RX=3.2,RD=1.15,Z0=9.4,LEN=NB*BAY,ZC=Z0-LEN/2,HT=LV*LH+.5;
-  var d=new THREE.Object3D(),unit=new THREE.BoxGeometry(1,1,1),white=new THREE.Color(1,1,1),n=0,side,b,lv,s,rr,z;
-  /* carton face: soft edge shading and a tape seam, tinted per carton */
-  var tc=D.createElement('canvas');tc.width=tc.height=128;var tx=tc.getContext('2d');
-  tx.fillStyle='#fff';tx.fillRect(0,0,128,128);tx.strokeStyle='rgba(0,0,0,.12)';tx.lineWidth=16;tx.strokeRect(0,0,128,128);
-  tx.strokeStyle='rgba(0,0,0,.3)';tx.lineWidth=5;tx.strokeRect(0,0,128,128);tx.fillStyle='rgba(0,0,0,.07)';tx.fillRect(53,0,22,128);
-  var carton=new THREE.CanvasTexture(tc);carton.encoding=THREE.sRGBEncoding;carton.anisotropy=4;
-  var KR=[lin('#c9a26b'),lin('#b98f58'),lin('#d6b17e'),lin('#a9804a')],PAP=lin('#e6e2d8'),cnt=2*NB*LV*2;
-  var im=new THREE.InstancedMesh(unit,new THREE.MeshStandardMaterial({map:carton,roughness:.86,metalness:0}),cnt);
-  /* pick lights: one lamp under every pallet position, lit in the colour of that stretch of the walk */
-  var lamps=new THREE.InstancedMesh(unit,new THREE.MeshBasicMaterial({color:0xffffff}),cnt),lampZ=new Float32Array(cnt),lampOn=new Float32Array(cnt);
-  for(side=-1;side<=1;side+=2)for(b=0;b<NB;b++){rr=rng(4000+(b%PER)*53+(side>0?17:0));for(lv=0;lv<LV;lv++)for(s=0;s<2;s++){
-    var gap=rr()<.1,cw=1.0+rr()*.16,chh=.78+rr()*.46,cd=.86+rr()*.2,cix=rr(),jx=(rr()-.5)*.08,jr=(rr()-.5)*.07,on=rr()<.42;
-    z=Z0-BAY/2-b*BAY+(s?.68:-.68);
-    d.position.set(side*(RX+RD/2+jx),lv*LH+.13+chh/2,z);d.rotation.set(0,jr,0);if(gap)d.scale.set(.0001,.0001,.0001);else d.scale.set(cd,chh,cw);d.updateMatrix();
-    im.setMatrixAt(n,d.matrix);im.setColorAt(n,cix<.16?PAP:KR[(cix*977|0)%4]);
-    d.position.set(side*(RX-.09),lv*LH+.07,z);d.rotation.set(0,0,0);d.scale.set(.05,.08,.42);d.updateMatrix();
-    lamps.setMatrixAt(n,d.matrix);lamps.setColorAt(n,white);lampZ[n]=z;lampOn[n]=(!gap&&on)?1:0;n++;
-  }}
-  im.frustumCulled=false;lamps.frustumCulled=false;lamps.instanceColor.setUsage(THREE.DynamicDrawUsage);grp.add(im);grp.add(lamps);
-  /* steel frame */
-  var parts=[],cu=lin('#2b303b'),cb=lin('#5a6170');
-  for(side=-1;side<=1;side+=2){
-    for(b=0;b<=NB;b++){parts.push([side*(RX-.02),HT/2,Z0-b*BAY,.11,HT,.11,cu]);parts.push([side*(RX+RD+.02),HT/2,Z0-b*BAY,.11,HT,.11,cu])}
-    for(lv=0;lv<LV;lv++)parts.push([side*(RX-.02),lv*LH+.07,ZC,.07,.13,LEN,cb]);
+/* one eased glide for wheel, keys and links; a single wheel notch carries you to the next stop */
+var touch=!!(W.matchMedia&&W.matchMedia('(pointer:coarse)').matches);
+var glide=(function(){
+  var target=W.scrollY,pos=target,set=target,raf=0,lastT=0,rate=8,idle=0,dir=1,cardAt=0;
+  function maxY(){return Math.max(0,root.scrollHeight-W.innerHeight)}
+  function stop(){if(raf)cancelAnimationFrame(raf);raf=0;clearTimeout(idle)}
+  function tick(now){
+    var dt=Math.min(.05,(now-lastT)/1000);if(!(dt>0))dt=.016;lastT=now;
+    if(Math.abs(W.scrollY-set)>4){raf=0;target=pos=W.scrollY;return}
+    pos+=(target-pos)*(1-Math.exp(-dt*rate));
+    var done=Math.abs(target-pos)<.6;if(done)pos=target;
+    W.scrollTo({top:pos,behavior:'instant'});set=W.scrollY;
+    raf=done?0:requestAnimationFrame(tick);
   }
-  var fm=new THREE.InstancedMesh(unit,new THREE.MeshStandardMaterial({roughness:.5,metalness:.35}),parts.length);
-  parts.forEach(function(p,i){d.position.set(p[0],p[1],p[2]);d.rotation.set(0,0,0);d.scale.set(p[3],p[4],p[5]);d.updateMatrix();fm.setMatrixAt(i,d.matrix);fm.setColorAt(i,p[6])});
-  fm.frustumCulled=false;grp.add(fm);
-  /* floor, guide lines, ceiling strips */
-  var fl=new THREE.Mesh(new THREE.PlaneGeometry(2*RX+2*RD+.6,LEN),new THREE.MeshStandardMaterial({color:lin('#171a21'),roughness:.42,metalness:.45}));
-  fl.rotation.x=-Math.PI/2;fl.position.set(0,0,ZC);grp.add(fl);
-  var tapeM=new THREE.MeshBasicMaterial({color:0xffffff});
-  [-1,1].forEach(function(sd){var t=new THREE.Mesh(unit,tapeM);t.scale.set(.09,.012,LEN);t.position.set(sd*(RX-.42),.007,ZC);grp.add(t)});
-  var strips=new THREE.InstancedMesh(unit,new THREE.MeshBasicMaterial({color:lin('#dfe5ff')}),NB*2);n=0;
-  for(b=0;b<NB;b++)for(side=-1;side<=1;side+=2){d.position.set(side*1.5,10.85,Z0-BAY/2-b*BAY);d.rotation.set(0,0,0);d.scale.set(.16,.05,1.7);d.updateMatrix();strips.setMatrixAt(n++,d.matrix)}
-  strips.frustumCulled=false;grp.add(strips);
-  /* light at the end of the aisle: it grows as the walk reaches shipping */
-  var gc=D.createElement('canvas');gc.width=gc.height=128;var gx=gc.getContext('2d'),gg=gx.createRadialGradient(64,64,2,64,64,64);
-  gg.addColorStop(0,'rgba(255,255,255,1)');gg.addColorStop(.35,'rgba(255,255,255,.45)');gg.addColorStop(1,'rgba(255,255,255,0)');gx.fillStyle=gg;gx.fillRect(0,0,128,128);
-  var doorM=new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(gc),transparent:true,opacity:0,blending:THREE.AdditiveBlending,depthWrite:false,fog:false});
-  var door=new THREE.Mesh(new THREE.PlaneGeometry(26,26),doorM);door.position.set(0,3.4,-70);sc.add(door);
-  /* three lamps down the aisle, each in the colour of its own stretch */
-  sc.add(new THREE.HemisphereLight(0x97a3c6,0x08090d,.3));
-  var p0=new THREE.PointLight(0xffffff,2.5,30,1.5);p0.position.set(0,2.7,-6.5);sc.add(p0);
-  var p1=new THREE.PointLight(0xffffff,1.6,42,1.5);p1.position.set(0,4.2,-23);sc.add(p1);
-  var p2=new THREE.PointLight(0xffffff,1.3,46,1.5);p2.position.set(0,5,-44);sc.add(p2);
-  return{r:r,scene:sc,cam:cam,grp:grp,per:PER*BAY,bay:BAY,lamps:lamps,lcol:lamps.instanceColor.array,lampZ:lampZ,lampOn:lampOn,n:cnt,tape:tapeM,door:door,doorM:doorM,p0:p0,p1:p1,p2:p2,bg:bg,baseFov:54};
-}
-if(THREE){try{A=initAisle()}catch(e){A=null}}
-if(!A)root.classList.add('no-gl');
-
-var sim=null;
-
-/* ---------- loop ---------- */
-var sm=W.scrollY,last=0,T=0,tick=0,px=0,py=0,ptx=0,pty=0,drift=0,vel=0;
-var S={acc:'',si:-1,bay:-1};
-function pad(n){n=String(n);return n.length>=3?n:('000'+n).slice(-3)}
-
-function frame(now){
-  requestAnimationFrame(frame);
-  var dt=Math.min(.05,(now-last)/1000);if(!(dt>0))dt=.016;last=now;if(!reduce)T+=dt;
-  if(++tick%30===0&&(W.innerWidth!==M.W||W.innerHeight!==M.H))measure();
-  var sy=W.scrollY,H=M.H,prev=sm,i,ix,r,g,b,v;
-  sm+=(sy-sm)*(reduce?1:1-Math.exp(-dt*7));if(Math.abs(sy-sm)<.1)sm=sy;
-  vel+=((sm-prev)/dt-vel)*.2;
-  ptx+=(px-ptx)*(1-Math.exp(-dt*3));pty+=(py-pty)*(1-Math.exp(-dt*3));
-  if(!reduce)drift+=dt*.55*clamp(1-sm/(H*.8),0,1);
-  /* where on the colour journey is the middle of the screen */
-  var cc=beat(M.mids,sm+H*.5);
-  ix=ci(cc);r=Math.round(LS[ix]*255);g=Math.round(LS[ix+1]*255);b=Math.round(LS[ix+2]*255);v='rgb('+r+','+g+','+b+')';
-  if(v!==S.acc){S.acc=v;root.style.setProperty('--acc',v);if(sim)sim.color(v)}
-  var si=clamp(Math.round(cc),0,NAMES.length-1),zv=sm*KZ+drift,bay=Math.floor(zv/2.8)+1;
-  if(si!==S.si||bay!==S.bay){
-    if(si!==S.si)navA.forEach(function(a){if(a.getAttribute('href')==='#'+NAVID[si])a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
-    S.si=si;S.bay=bay;loc.textContent='Aisle A · Bay '+pad(bay)+' · '+NAMES[si];
+  function run(r){rate=r;if(!raf){pos=set=W.scrollY;lastT=performance.now();raf=requestAnimationFrame(tick)}}
+  function to(y,r){if(!raf)pos=W.scrollY;target=clamp(y,0,maxY());run(r||7)}
+  function page(i){i=clamp(i,0,N_STOP-1);to(tops[i],Math.abs(i-rawProgress())>1.5?4.2:6.5)}
+  /* when the wheel rests between two stops, finish the trip in the direction of travel */
+  function settle(){var p=progressAt(target),i=dir>0?Math.ceil(p-.08):Math.floor(p+.08);to(tops[clamp(i,0,N_STOP-1)],6.5)}
+  if(!reduce){
+    W.addEventListener('wheel',function(e){
+      if(e.ctrlKey||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;
+      var card=e.target.closest&&e.target.closest('.card');
+      if(card&&card.scrollHeight>card.clientHeight+44){
+        var end=e.deltaY>0?card.scrollTop+card.clientHeight>=card.scrollHeight-2:card.scrollTop<=0;
+        if(!end){cardAt=performance.now();return}
+        if(performance.now()-cardAt<500){cardAt=performance.now();e.preventDefault();return}
+      }
+      e.preventDefault();
+      var d=e.deltaY*(e.deltaMode===1?36:e.deltaMode===2?W.innerHeight:1);
+      if(!d)return;
+      d=clamp(d*1.2,-W.innerHeight*.9,W.innerHeight*.9);dir=d>0?1:-1;
+      if(!raf)target=pos=W.scrollY;
+      target=clamp(target+d,0,maxY());run(8);
+      clearTimeout(idle);idle=setTimeout(settle,150);
+    },{passive:false});
   }
-  if(sim)sim.tick(dt);
-  if(A){
-    var a=A,d,k,col=a.lcol,sh=zv%a.per,prog=clamp(sm/M.max,0,1);
-    a.grp.position.z=sh;
-    ix=ci(cc+6*LOOK);a.p0.color.setRGB(LL[ix],LL[ix+1],LL[ix+2]);
-    ix=ci(cc+22*LOOK);a.p1.color.setRGB(LL[ix],LL[ix+1],LL[ix+2]);
-    ix=ci(cc+44*LOOK);a.p2.color.setRGB(LL[ix],LL[ix+1],LL[ix+2]);
-    for(i=0;i<a.n;i++){d=-(a.lampZ[i]+sh);ix=ci(cc+(d>0?d:0)*LOOK);k=a.lampOn[i]?1:.045;col[i*3]=LL[ix]*k;col[i*3+1]=LL[ix+1]*k;col[i*3+2]=LL[ix+2]*k}
-    a.lamps.instanceColor.needsUpdate=true;
-    ix=ci(cc);a.tape.color.setRGB(LL[ix]*.75,LL[ix+1]*.75,LL[ix+2]*.75);
-    a.scene.background.setRGB(a.bg.r+LL[ix]*.014,a.bg.g+LL[ix+1]*.014,a.bg.b+LL[ix+2]*.014);a.scene.fog.color.copy(a.scene.background);
-    ix=ci(cc+50*LOOK);a.doorM.color.setRGB(.55+LL[ix]*.45,.55+LL[ix+1]*.45,.55+LL[ix+2]*.45);
-    a.doorM.opacity=.16+.74*ss(.45,1,prog);a.door.position.z=lerp(-74,-40,ss(.5,1,prog));
-    a.cam.position.x=ptx*.16;a.cam.rotation.set(-.03-pty*.012,-ptx*.028,0);
-    var fov=a.baseFov+(reduce?0:clamp(Math.abs(vel)/2600,0,1)*4.5);if(Math.abs(fov-a.cam.fov)>.02){a.cam.fov+=(fov-a.cam.fov)*.15;a.cam.updateProjectionMatrix()}
-    a.r.render(a.scene,a.cam);
-  }
-}
-
-/* ---------- wiring ---------- */
+  W.addEventListener('pointerdown',function(e){if(e.target===root)stop()});
+  return{page:page,stop:stop,current:function(){return raf?progressAt(target):rawProgress()}};
+})();
+goTo=function(i){
+  measure();
+  if(reduce||touch){W.scrollTo({top:tops[i],behavior:reduce?'auto':'smooth'});return}
+  glide.page(i);
+};
+W.addEventListener('keydown',function(e){
+  if(e.altKey||e.ctrlKey||e.metaKey)return;
+  var t=e.target,inCard=t.closest&&t.closest('.card'),onControl=t.closest&&t.closest('button,a,summary,input');
+  var k=e.key,n=null;
+  if(k==='PageDown'||(k==='ArrowDown'&&!inCard)||(k===' '&&!onControl&&!e.shiftKey))n=Math.floor(glide.current()+.08)+1;
+  else if(k==='PageUp'||(k==='ArrowUp'&&!inCard)||(k===' '&&!onControl&&e.shiftKey))n=Math.ceil(glide.current()-.08)-1;
+  else if(k==='Home'&&!inCard)n=0;else if(k==='End'&&!inCard)n=N_STOP-1;
+  if(n===null)return;e.preventDefault();goTo(clamp(n,0,N_STOP-1));
+});
 D.addEventListener('click',function(e){
   var a=e.target.closest?e.target.closest('a[href^="#"]'):null;if(!a)return;
-  var id=a.getAttribute('href').slice(1),el=D.getElementById(id);if(!el)return;e.preventDefault();
-  var y=0,p;if(id!=='top'){p=$('.panel',el)||el;y=docTop(p)-Math.max(76,(M.H-p.offsetHeight)/2)}
-  W.scrollTo({top:Math.max(0,y),behavior:reduce?'auto':'smooth'});
+  var id=a.getAttribute('href').slice(1),n=stops.map(function(s){return s.id}).indexOf(id);if(n<0)return;
+  e.preventDefault();stopTour();tuck(false);goTo(n);if(W.history&&history.replaceState)history.replaceState(null,'','#'+id);
 });
+
+/* guided tour: the mountain plays itself */
+var tour=null,tourBtns=$$('[data-tour]');
+function paintTour(){tourBtns.forEach(function(b){var on=!!tour;b.setAttribute('aria-pressed',on?'true':'false');b.textContent=on?'❚❚ Pause':(b.closest('.hero')?'▶ Take the tour':'▶ Tour')})}
+function stopTour(){if(tour){clearTimeout(tour);tour=null;paintTour()}}
+function step(){var n=Math.round(rawProgress())+1;if(n>=N_STOP){stopTour();return}goTo(n);tour=setTimeout(step,7000);paintTour()}
+tourBtns.forEach(function(b){b.addEventListener('click',function(){if(tour){stopTour();return}tuck(false);if(Math.round(rawProgress())>=N_STOP-1){goTo(0);tour=setTimeout(step,2600);paintTour()}else step()})});
+['wheel','touchstart'].forEach(function(ev){W.addEventListener(ev,stopTour,{passive:true})});
+W.addEventListener('keydown',stopTour);
+D.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.card summary,.peak'))stopTour()});
+
+/* greeting */
+(function(){
+  var hi=$('#hi'),ln=$('#gline'),g=$('#greet'),d=new Date(),h=d.getHours(),day=d.getDate();
+  var hello=h<5||h>=22?'Up late? Same here.':h<12?'Good morning.':h<17?'Good afternoon.':'Good evening.';
+  if(mo===11&&(day===24||day===25))hello='Merry Christmas.';else if((mo===11&&day===31)||(mo===0&&day===1))hello='Happy New Year.';
+  var lines=["Today's forecast: clear skies and a 100% chance of shipping.","Packed and ready: one project manager.","Every summit starts at base camp.","Status: green. Risks: logged. Ropes: checked.","Good plans travel light.","On-time delivery is a habit, not a lucky day.","The backlog is groomed and the coffee is fresh."];
+  var last=store('jade-greet'),pick;do{pick=lines[Math.floor(Math.random()*lines.length)]}while(pick===last);store('jade-greet',pick);
+  hi.textContent=hello;
+  if(reduce){ln.textContent=pick;g.classList.add('done');return}
+  ln.textContent='';var n=0;setTimeout(function type(){n++;ln.textContent=pick.slice(0,n);if(n<pick.length)setTimeout(type,24+Math.random()*30);else g.classList.add('done')},1700);
+})();
+
+/* copy email */
 $('#copy').addEventListener('click',function(){
   var bn=this,t='jadejadeja07@gmail.com';
-  function done(m){bn.textContent=m;setTimeout(function(){bn.textContent='Copy email'},1500)}
+  function done(m){bn.textContent=m;setTimeout(function(){bn.textContent='Copy email'},1600)}
   function sel(){var r=D.createRange();r.selectNodeContents($('#mail'));var s=W.getSelection();s.removeAllRanges();s.addRange(r);done('Email selected')}
   if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){done('Copied')}).catch(sel);else sel();
 });
-if('IntersectionObserver' in W){
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -12% 0px'});
-  panels.forEach(function(p){io.observe(p)});
-}else panels.forEach(function(p){p.classList.add('in')});
-W.addEventListener('pointermove',function(e){if(e.pointerType==='mouse'){px=(e.clientX/Math.max(1,M.W))*2-1;py=(e.clientY/Math.max(1,M.H))*2-1}},{passive:true});
+
+/* ---------- loop ---------- */
+var hAlt=$('#hAlt'),hStop=$('#hStop'),hTime=$('#hTime'),prog=$('#prog');
+var cur=0,last=0,T=0,tick=0,shown=0,lastAlt=0,lastMin=-1;
+var slowSum=0,slowN=0;
+function frame(now){
+  requestAnimationFrame(frame);
+  var gap=now-last;
+  if(SC&&last&&gap<200&&!D.hidden){slowSum+=gap;if(++slowN>=60){if(slowSum/slowN>26)SC.lighten();slowSum=slowN=0}}
+  var dt=Math.min(.05,(now-last)/1000);if(!(dt>0))dt=.016;last=now;if(!reduce)T+=dt;
+  if(++tick%45===0)measure();
+  var raw=rawProgress(),goal=raw;
+  cur+=(goal-cur)*(reduce?1:1-Math.exp(-dt*(touch?5:9)));if(Math.abs(goal-cur)<.0008)cur=goal;
+  var on=Math.abs(raw-Math.round(raw))<.4?Math.round(raw):-1;
+  if(on!==shown){
+    if(shown>=0)stops[shown].classList.remove('on');
+    if(on>=0){stops[on].classList.add('on');var card=$('.card',stops[on]);if(card){card.scrollTop=0;$$('[data-n]',card).forEach(count)}}
+    shown=on;
+  }
+  var a=Math.min(N_STOP-2,Math.floor(cur)),f=cur-a,alt=Math.round(lerp(ALT[a],ALT[a+1],f)/10)*10,mins=Math.round(lerp(MINS[a],MINS[a+1],f));
+  if(alt!==lastAlt){lastAlt=alt;hAlt.textContent=alt.toLocaleString('en-US')}
+  if(mins!==lastMin){lastMin=mins;hTime.textContent=('0'+Math.floor(mins/60)).slice(-2)+':'+('0'+mins%60).slice(-2);hStop.textContent=Math.round(cur)}
+  prog.style.transform='scaleX('+(raw/(N_STOP-1)).toFixed(4)+')';
+  if(SC)SC.render(cur,dt,T,D.body.classList.contains('tucked'));
+}
 W.addEventListener('resize',measure);
-if(W.ResizeObserver)new ResizeObserver(measure).observe(D.body);
-if(D.fonts&&D.fonts.ready)D.fonts.ready.then(function(){measure();if(sim)sim.redraw()});
-measure();requestAnimationFrame(frame);
+if(D.fonts&&D.fonts.ready)D.fonts.ready.then(measure);
+
+/* let the loading screen paint before building the mountain */
+setTimeout(function(){
+  try{SC=buildScene()}catch(e){SC=null;if(W.console)console.error(e)}
+  if(!SC)D.body.classList.add('no-gl');
+  measure();var raw=rawProgress();cur=raw;
+  requestAnimationFrame(frame);
+  setTimeout(function(){$('#loader').classList.add('gone')},350);
+},80);
 })();
 </script>
 </body>
